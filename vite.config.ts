@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
+  base: './',
   plugins: [
     react(),
     VitePWA({
@@ -13,12 +14,12 @@ export default defineConfig({
         short_name: 'Language Tutor',
         description:
           'Ứng dụng học tiếng Anh & tiếng Trung cá nhân và theo nhóm, hỗ trợ offline, đồng bộ PC ↔ iPhone và AI Tutor sửa lỗi.',
-        start_url: '/',
+        start_url: './',
         display: 'standalone',
         background_color: '#F7F6F2',
         theme_color: '#0D7A6F',
         lang: 'vi',
-        scope: '/',
+        scope: './',
         orientation: 'portrait',
         icons: [
           { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any maskable' },
