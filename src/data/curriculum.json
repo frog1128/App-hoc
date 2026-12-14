@@ -1,0 +1,2215 @@
+{
+  "zhGrammar": [
+    {
+      "id": "zh-gram-hsk1-word-order",
+      "language": "zh",
+      "level": "HSK1",
+      "order_index": 1,
+      "title": "Trật tự câu cơ bản: Thời gian & Địa điểm đứng TRƯỚC động từ",
+      "summary_vi": "Khác biệt lớn nhất giữa tiếng Việt và tiếng Trung: không đặt thời gian/nơi chốn ở cuối câu.",
+      "theory_vi": "Người Việt hay nói \"Tôi làm việc ở công ty hôm nay\", nhưng trong tiếng Trung phổ thông, trạng ngữ Thời gian và Địa điểm luôn đặt TRƯỚC động từ chính. Công thức vàng: Chủ ngữ + Thời gian + Ở đâu (在 + địa điểm) + Làm gì.",
+      "structure": "S + Thời gian + 在 + Địa điểm + V + O",
+      "usage_vi": [
+        "Nói lịch làm việc, hẹn gặp khách hàng, mô tả thói quen hàng ngày.",
+        "Tránh thói quen dịch từng chữ theo trật tự tiếng Việt."
+      ],
+      "examples": [
+        {
+          "target": "我明天上午在公司开会。",
+          "pinyin": "Wǒ míngtiān shàngwǔ zài gōngsī kāihuì.",
+          "translation_vi": "Sáng mai tôi họp ở công ty."
+        },
+        {
+          "target": "她下午去银行办转账。",
+          "pinyin": "Tā xiàwǔ qù yínháng bàn zhuǎnzhàng.",
+          "translation_vi": "Buổi chiều cô ấy ra ngân hàng làm chuyển khoản."
+        }
+      ],
+      "comparisons": [
+        {
+          "confused_with": "Đặt 在 + địa điểm ở cuối câu như tiếng Việt",
+          "difference_vi": "Tiếng Việt nói \"Tôi làm việc ở công ty\", tiếng Trung PHẢI nói \"Tôi ở công ty làm việc\".",
+          "wrong_example": "我工作在公司。",
+          "right_example": "我在公司工作。"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "zh-g1-ex1",
+          "type": "mcq",
+          "prompt": "Chọn câu đúng ngữ pháp cho nghĩa \"Hôm nay tôi làm việc ở nhà\":",
+          "options": [
+            "我工作在家今天。",
+            "我今天在家工作。",
+            "我在家工作今天。",
+            "今天工作我在家。"
+          ],
+          "answer": "我今天在家工作。",
+          "explanation_vi": "Trật tự đúng: Chủ ngữ (我) + Thời gian (今天) + Địa điểm (在家) + Động từ (工作)."
+        }
+      ],
+      "test_questions": [
+        {
+          "id": "zh-g1-t1",
+          "type": "mcq",
+          "prompt": "Dịch đúng sang tiếng Trung: \"Chiều mai chúng tôi họp với khách hàng.\"",
+          "options": [
+            "我们开会和客户明天下午。",
+            "我们明天下午和客户开会。",
+            "明天下午开会我们和客户。",
+            "我们和客户明天下午开会吗。"
+          ],
+          "answer": "我们明天下午和客户开会。",
+          "explanation_vi": "Chủ ngữ (我们) + Thời gian (明天下午) + Đối tượng (和客户) + Động từ (开会)."
+        }
+      ]
+    },
+    {
+      "id": "zh-gram-hsk2-bu-vs-mei",
+      "language": "zh",
+      "level": "HSK2",
+      "order_index": 2,
+      "title": "Phân biệt phủ định 不 (bù) và 没 / 没有 (méi / méiyǒu)",
+      "summary_vi": "Nắm chắc khi nào phủ định bằng 不 và khi nào bắt buộc dùng 没 để không nói sai ý.",
+      "theory_vi": "不 (bù) dùng để phủ định ý muốn chủ quan, thói quen, sự thật ở hiện tại hoặc tương lai (và luôn đi với 是: 不是). 没 / 没有 (méi / méiyǒu) dùng để phủ định hành động ĐÃ xảy ra trong quá khứ (chưa làm) và luôn dùng với động từ 有 (没有 - không có).",
+      "structure": "Hiện tại / Ý muốn / Thói quen: S + 不 + V/Adj\nQuá khứ (chưa làm) / Không có: S + 没(有) + V",
+      "usage_vi": [
+        "Nói chưa nhận được hóa đơn / chưa chuyển khoản -> dùng 没(有).",
+        "Nói không thích, không phải, ngày mai không đi -> dùng 不."
+      ],
+      "examples": [
+        {
+          "target": "我们还没有收到发票。",
+          "pinyin": "Wǒmen hái méiyǒu shōudào fāpiào.",
+          "translation_vi": "Chúng tôi vẫn chưa nhận được hóa đơn."
+        },
+        {
+          "target": "我明天不去银行。",
+          "pinyin": "Wǒ míngtiān bú qù yínháng.",
+          "translation_vi": "Ngày mai tôi không đi ngân hàng."
+        }
+      ],
+      "comparisons": [
+        {
+          "confused_with": "Dùng 不 với 有 hoặc dùng 不 cho việc chưa xảy ra ở quá khứ",
+          "difference_vi": "Không bao giờ nói \"不有\" -> luôn là \"没有\". Nếu nói \"hôm qua tôi không đi làm\" -> \"昨天我没上班\", không dùng 不.",
+          "wrong_example": "昨天我没去公司了 / 我不有时间。",
+          "right_example": "昨天我没去公司 / 我没有时间。"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "zh-g2-ex1",
+          "type": "mcq",
+          "prompt": "客户今天上午___回复我的邮件。(Khách hàng sáng nay vẫn chưa trả lời email của tôi.)",
+          "options": [
+            "不",
+            "没",
+            "不是",
+            "别"
+          ],
+          "answer": "没",
+          "explanation_vi": "Phủ định hành động đã/chưa xảy ra tính đến hiện tại (sáng nay chưa trả lời) dùng 没."
+        }
+      ],
+      "test_questions": [
+        {
+          "id": "zh-g2-t1",
+          "type": "mcq",
+          "prompt": "Chọn câu đúng cho nghĩa \"Tôi không có thời gian\":",
+          "options": [
+            "我不有时间。",
+            "我没有时间。",
+            "我没是时间。",
+            "我不时间。"
+          ],
+          "answer": "我没有时间。",
+          "explanation_vi": "Động từ 有 chỉ đi với phủ định 没 -> 没有."
+        }
+      ]
+    },
+    {
+      "id": "zh-gram-hsk3-ba-sentence",
+      "language": "zh",
+      "level": "HSK3",
+      "order_index": 3,
+      "title": "Câu chữ 把 (bǎ) trong giao tiếp công sở",
+      "summary_vi": "Cấu trúc cực kỳ thông dụng khi nhờ đồng nghiệp gửi file, chuyển báo cáo hoặc xử lý hồ sơ.",
+      "theory_vi": "Câu chữ 把 nhấn mạnh việc tác động/xử lý một sự vật xác định để làm nó thay đổi vị trí hoặc trạng thái (ví dụ: gửi báo cáo CHO tôi, đặt tài liệu LÊN bàn, đối chiếu XONG hóa đơn). Sau động từ bắt buộc phải có thành phần bổ ngữ (给, 完, 好, 在...).",
+      "structure": "S + 把 + Tân ngữ xác định + Động từ + Thành phần khác (给/完/好/了...)",
+      "usage_vi": [
+        "Nhờ gửi tài liệu: 请把报告发给我 (Vui lòng gửi báo cáo cho tôi).",
+        "Xác nhận đã làm xong việc cụ thể: 我已经把账对好了 (Tôi đã đối chiếu xong sổ sách rồi)."
+      ],
+      "examples": [
+        {
+          "target": "请把发票发到我的邮箱。",
+          "pinyin": "Qǐng bǎ fāpiào fā dào wǒ de yóuxiāng.",
+          "translation_vi": "Vui lòng gửi hóa đơn vào hộp thư của tôi."
+        },
+        {
+          "target": "我已经把财务报告发给经理了。",
+          "pinyin": "Wǒ yǐjīng bǎ cáiwù bàogào fā gěi jīnglǐ le.",
+          "translation_vi": "Tôi đã gửi báo cáo tài chính cho giám đốc rồi."
+        }
+      ],
+      "comparisons": [
+        {
+          "confused_with": "Để động từ đứng trơ một mình sau 把",
+          "difference_vi": "Không nói \"请把报告发\" mà phải có kết quả/hướng đi phía sau: \"发给我\" (gửi cho tôi).",
+          "wrong_example": "请把邮件看。",
+          "right_example": "请把邮件看一下。"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "zh-g3-ex1",
+          "type": "mcq",
+          "prompt": "Hoàn thành câu: 请___这份财务报告发给我。",
+          "options": [
+            "被",
+            "把",
+            "对",
+            "从"
+          ],
+          "answer": "把",
+          "explanation_vi": "Nhấn mạnh hành động gửi (发给) bản báo cáo xác định này (这份财务报告) cho tôi -> dùng 把."
+        }
+      ],
+      "test_questions": [
+        {
+          "id": "zh-g3-t1",
+          "type": "mcq",
+          "prompt": "Chọn câu chữ 把 đúng ngữ pháp:",
+          "options": [
+            "我把发票开。",
+            "我已经把发票开好了。",
+            "我把不开好发票。",
+            "我把已经发票开好了。"
+          ],
+          "answer": "我已经把发票开好了。",
+          "explanation_vi": "Phó từ 已经 đứng trước 把, và sau động từ 开 có bổ ngữ kết quả 好了."
+        }
+      ]
+    }
+  ],
+  "hanziList": [
+    {
+      "id": "zh-hz-01",
+      "character": "公",
+      "pinyin": "gōng",
+      "meaning_vi": "công (công ty, chung)",
+      "level": "HSK1",
+      "radicals_vi": "Bộ Bát (八 - trên) + Bộ Tư (厶 - dưới)",
+      "structure_type_vi": "Kết cấu trên – dưới (上下结构)",
+      "stroke_count": 4,
+      "stroke_order_steps_vi": [
+        "1. Phẩy (丿) bên trái",
+        "2. Mác (㇏) bên phải",
+        "3. Phẩy gập (𠃋) ở dưới",
+        "4. Chấm (丶) chốt bên phải"
+      ],
+      "example_word": "公司",
+      "example_word_pinyin": "gōngsī",
+      "example_word_vi": "công ty"
+    },
+    {
+      "id": "zh-hz-02",
+      "character": "钱",
+      "pinyin": "qián",
+      "meaning_vi": "tiền",
+      "level": "HSK1",
+      "radicals_vi": "Bộ Kim (钅 - kim loại/tiền bạc bên trái) + 戋 (biểu âm bên phải)",
+      "structure_type_vi": "Kết cấu trái – phải (左右结构)",
+      "stroke_count": 10,
+      "stroke_order_steps_vi": [
+        "1-5. Viết bộ Kim (钅) bên trái từ trên xuống",
+        "6-7. Hai nét ngang (一, 一) bên phải",
+        "8. Nét nghiêng móc (㇂) dài xuống",
+        "9. Nét phẩy (丿) cắt qua",
+        "10. Nét chấm (丶) trên cùng bên phải"
+      ],
+      "example_word": "多少钱",
+      "example_word_pinyin": "duōshao qián",
+      "example_word_vi": "bao nhiêu tiền"
+    },
+    {
+      "id": "zh-hz-03",
+      "character": "发",
+      "pinyin": "fā",
+      "meaning_vi": "gửi đi, phát hành (email, hóa đơn)",
+      "level": "HSK2",
+      "radicals_vi": "Bộ Hựu (又 - bàn tay) kết hợp nét phẩy gập",
+      "structure_type_vi": "Kết cấu đơn thể (独体结构)",
+      "stroke_count": 5,
+      "stroke_order_steps_vi": [
+        "1. Nét phẩy gập ngang (𠃋)",
+        "2. Nét phẩy dài (丿) xuyên xuống trái",
+        "3. Nét ngang phẩy (㇇)",
+        "4. Nét mác (㇏) sang phải",
+        "5. Nét chấm (丶) ở góc trên phải"
+      ],
+      "example_word": "发票 / 发邮件",
+      "example_word_pinyin": "fāpiào / fā yóujiàn",
+      "example_word_vi": "hóa đơn / gửi email"
+    },
+    {
+      "id": "zh-hz-04",
+      "character": "账",
+      "pinyin": "zhàng",
+      "meaning_vi": "sổ sách, tài khoản, công nợ",
+      "level": "HSK3",
+      "radicals_vi": "Bộ Bối (贝 - vỏ sò/tiền tệ bên trái) + 长 (cháng - bên phải)",
+      "structure_type_vi": "Kết cấu trái – phải (左右结构)",
+      "stroke_count": 8,
+      "stroke_order_steps_vi": [
+        "1-4. Viết bộ Bối (贝): sổ, ngang gập, phẩy, chấm",
+        "5. Nét phẩy ngắn (丿) trên đầu chữ 长",
+        "6. Nét ngang (一)",
+        "7. Nét sổ hất (𠄌)",
+        "8. Nét mác (㇏) dứt khoát"
+      ],
+      "example_word": "转账 / 账单",
+      "example_word_pinyin": "zhuǎnzhàng / zhàngdān",
+      "example_word_vi": "chuyển khoản / bảng kê"
+    }
+  ],
+  "zhListening": [
+    {
+      "id": "zh-list-01",
+      "language": "zh",
+      "level": "HSK1",
+      "topic": "Office",
+      "subtype": "sentence",
+      "title": "Nghe câu: Hẹn lịch họp sáng mai",
+      "audio_script": "请问你明天上午十点有时间开会吗？",
+      "pinyin_script": "Qǐngwèn nǐ míngtiān shàngwǔ shí diǎn yǒu shíjiān kāihuì ma?",
+      "translation_vi": "Xin hỏi 10 giờ sáng mai bạn có thời gian họp không?",
+      "blank_sentence": "请问你明天上午十点有___开会吗？",
+      "blank_answer": "时间"
+    },
+    {
+      "id": "zh-list-02",
+      "language": "zh",
+      "level": "HSK2",
+      "topic": "Accounting",
+      "subtype": "dialogue",
+      "title": "Hội thoại: Xuất hóa đơn và chuyển khoản",
+      "audio_script": "客户：你好，我已经通过银行转账付款了。请问什么时候可以开发票？ 会计：你好，我查一下银行账户。确认收款以后，我们今天下午就把电子发票发到您的邮箱。",
+      "pinyin_script": "Kèhù: Nǐ hǎo, wǒ yǐjīng tōngguò yínháng zhuǎnzhàng fùkuǎn le. Qǐngwèn shénme shíhou kěyǐ kāi fāpiào? Kuàijì: Nǐ hǎo, wǒ chá yíxià yínháng zhànghù. Quèrèn shōukuǎn yǐhòu, wǒmen jīntiān xiàwǔ jiù bǎ diànzǐ fāpiào fā dào nín de yóuxiāng.",
+      "translation_vi": "Khách hàng: Chào bạn, tôi đã thanh toán qua chuyển khoản ngân hàng rồi. Xin hỏi khi nào có thể xuất hóa đơn? Kế toán: Chào anh/chị, để tôi kiểm tra tài khoản ngân hàng. Sau khi xác nhận đã nhận tiền, chiều nay chúng tôi sẽ gửi hóa đơn điện tử vào email của anh/chị.",
+      "questions": [
+        {
+          "question": "Khách hàng đã thanh toán bằng cách nào?",
+          "options": [
+            "Tiền mặt (现金)",
+            "Chuyển khoản ngân hàng (银行转账)",
+            "Thẻ tín dụng",
+            "Chưa thanh toán"
+          ],
+          "answer": "Chuyển khoản ngân hàng (银行转账)",
+          "explanation_vi": "Khách hàng nói: \"我已经通过银行转账付款了\" (Tôi đã thanh toán qua chuyển khoản ngân hàng)."
+        },
+        {
+          "question": "Khi nào kế toán gửi hóa đơn điện tử?",
+          "options": [
+            "Sáng mai",
+            "Tuần sau",
+            "Chiều nay sau khi xác nhận nhận tiền",
+            "Thứ Sáu"
+          ],
+          "answer": "Chiều nay sau khi xác nhận nhận tiền",
+          "explanation_vi": "Kế toán nói: \"确认收款以后，我们今天下午就把电子发票发到您的邮箱。\""
+        }
+      ]
+    }
+  ],
+  "zhReading": [
+    {
+      "id": "zh-read-01",
+      "language": "zh",
+      "level": "HSK2",
+      "topic": "Work",
+      "title": "我的一天工作 (Một ngày làm việc của tôi)",
+      "paragraphs": [
+        {
+          "text": "我是一家贸易公司的财务会计。每天早上八点半到公司以后，我先查收邮件，然后回复客户的问题。",
+          "pinyin": "Wǒ shì yì jiā màoyì gōngsī de cáiwù kuàijì. Měitiān zǎoshang bā diǎn bàn dào gōngsī yǐhòu, wǒ xiān cháshōu yóujiàn, ránhòu huífù kèhù de wèntí.",
+          "translation_vi": "Tôi là kế toán tài chính của một công ty thương mại. Mỗi sáng 8 giờ rưỡi sau khi đến công ty, tôi kiểm tra email trước, rồi trả lời các câu hỏi của khách hàng."
+        },
+        {
+          "text": "下午我通常核对银行转账，给客户开发票，并准备月底的财务报告。虽然工作有点忙，但是我觉得很有意思。",
+          "pinyin": "Xiàwǔ wǒ tōngcháng héduì yínháng zhuǎnzhàng, gěi kèhù kāi fāpiào, bìng zhǔnbèi yuèdǐ de cáiwù bàogào. Suīrán gōngzuò yǒudiǎn máng, dànshì wǒ juéde hěn yǒuyìsi.",
+          "translation_vi": "Buổi chiều tôi thường đối chiếu chuyển khoản ngân hàng, xuất hóa đơn cho khách hàng và chuẩn bị báo cáo tài chính cuối tháng. Tuy công việc hơi bận, nhưng tôi thấy rất thú vị."
+        }
+      ],
+      "key_vocab": [
+        {
+          "term": "财务会计",
+          "pronunciation": "cáiwù kuàijì",
+          "meaning_vi": "kế toán tài chính"
+        },
+        {
+          "term": "查收邮件",
+          "pronunciation": "cháshōu yóujiàn",
+          "meaning_vi": "kiểm tra và nhận email"
+        },
+        {
+          "term": "核对",
+          "pronunciation": "héduì",
+          "meaning_vi": "đối chiếu, kiểm tra khớp"
+        },
+        {
+          "term": "虽然……但是……",
+          "pronunciation": "suīrán... dànshì...",
+          "meaning_vi": "tuy rằng... nhưng mà..."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Buổi sáng khi đến công ty, tác giả làm việc gì đầu tiên?",
+          "options": [
+            "Ra ngân hàng",
+            "Kiểm tra email (查收邮件)",
+            "Đi ăn trưa",
+            "Họp với giám đốc"
+          ],
+          "answer": "Kiểm tra email (查收邮件)",
+          "explanation_vi": "Đoạn 1: \"到公司以后，我先查收邮件\" (Sau khi đến công ty, tôi kiểm tra email trước)."
+        }
+      ]
+    }
+  ],
+  "zhWriting": [
+    {
+      "id": "zh-write-01",
+      "language": "zh",
+      "level": "HSK1",
+      "writing_type": "vi_to_target",
+      "title": "Dịch Việt – Trung: Giới thiệu công việc",
+      "instruction_vi": "Viết câu tiếng Trung giản thể (có thể gõ bằng bộ gõ Pinyin trên iPhone).",
+      "source_prompt": "Tôi là kế toán. Mỗi ngày tôi làm việc ở công ty.",
+      "sample_answer": "我是会计。我每天在公司工作。",
+      "sample_pinyin": "Wǒ shì kuàijì. Wǒ měitiān zài gōngsī gōngzuò.",
+      "key_phrases": [
+        "会计",
+        "每天",
+        "在公司工作"
+      ]
+    },
+    {
+      "id": "zh-write-02",
+      "language": "zh",
+      "level": "HSK2",
+      "writing_type": "message",
+      "title": "Viết tin nhắn WeChat công việc: Nhắc xác nhận email",
+      "instruction_vi": "Viết tin nhắn ngắn gửi đối tác Trung Quốc báo bạn vừa gửi báo cáo tài chính qua email và nhờ xác nhận.",
+      "source_prompt": "Nội dung: Chào anh Vương, tôi vừa gửi báo cáo tài chính tháng này qua email rồi. Anh vui lòng kiểm tra và xác nhận giúp tôi nhé. Cảm ơn!",
+      "sample_answer": "王经理您好，我刚刚把本月的财务报告发到您的邮箱了，请查收并确认，谢谢！",
+      "sample_pinyin": "Wáng jīnglǐ nín hǎo, wǒ gānggāng bǎ běnyuè de cáiwù bàogào fā dào nín de yóuxiāng le, qǐng cháshōu bìng quèrèn, xièxie!",
+      "key_phrases": [
+        "财务报告",
+        "邮箱",
+        "请查收",
+        "确认"
+      ]
+    },
+    {
+      "id": "zh-write-03",
+      "language": "zh",
+      "level": "HSK3",
+      "writing_type": "email",
+      "title": "Viết email tiếng Trung: Xác nhận thanh toán & xuất hóa đơn",
+      "instruction_vi": "Viết email ngắn thông báo đã nhận tiền chuyển khoản và sẽ xuất hóa đơn điện tử vào chiều nay.",
+      "source_prompt": "Gồm: cảm ơn đã chuyển khoản, xác nhận đã nhận tiền, chiều nay gửi hóa đơn điện tử.",
+      "sample_answer": "尊敬的客户：\n\n您好！我们已经收到贵公司的银行转账付款。我们今天下午会把电子发票发到您的邮箱，请注意查收。\n\n谢谢合作！",
+      "sample_pinyin": "Zūnjìng de kèhù: Nín hǎo! Wǒmen yǐjīng shōudào guì gōngsī de yínháng zhuǎnzhàng fùkuǎn. Wǒmen jīntiān xiàwǔ huì bǎ diànzǐ fāpiào fā dào nín de yóuxiāng, qǐng zhùyì cháshōu. Xièxie hézuò!",
+      "key_phrases": [
+        "已经收到",
+        "银行转账",
+        "电子发票",
+        "谢谢合作"
+      ]
+    }
+  ],
+  "zhSpeaking": [
+    {
+      "id": "zh-spk-01",
+      "language": "zh",
+      "level": "HSK1",
+      "drill_type": "shadowing",
+      "title": "Shadowing: Chào hỏi & giới thiệu nghề nghiệp",
+      "scenario_vi": "Chú ý rõ thanh điệu (đặc biệt biến điệu của 你好 -> ní hǎo và chữ 会计 -> kuàijì).",
+      "lines": [
+        {
+          "speaker": "Mẫu",
+          "text": "你好，很高兴认识你。",
+          "pinyin": "Nǐ hǎo, hěn gāoxìng rènshi nǐ.",
+          "translation_vi": "Xin chào, rất vui được làm quen với bạn."
+        },
+        {
+          "speaker": "Mẫu",
+          "text": "我在一家公司做财务会计。",
+          "pinyin": "Wǒ zài yì jiā gōngsī zuò cáiwù kuàijì.",
+          "translation_vi": "Tôi làm kế toán tài chính tại một công ty."
+        }
+      ]
+    },
+    {
+      "id": "zh-spk-02",
+      "language": "zh",
+      "level": "HSK2",
+      "drill_type": "rapid_response",
+      "title": "Phản xạ nhanh 5 giây: Giao tiếp công việc & mua sắm",
+      "scenario_vi": "Nghe câu hỏi và trả lời ngay bằng tiếng Trung, chú ý thanh điệu!",
+      "lines": [
+        {
+          "speaker": "Câu hỏi 1",
+          "text": "你明天上午有时间开会吗？",
+          "pinyin": "Nǐ míngtiān shàngwǔ yǒu shíjiān kāihuì ma?",
+          "translation_vi": "Sáng mai bạn có thời gian họp không?",
+          "hint_vi": "Gợi ý: 有时间，明天上午十点可以。(Có thời gian, 10 giờ sáng mai được.)"
+        },
+        {
+          "speaker": "Câu hỏi 2",
+          "text": "请问，发票发到哪个邮箱？",
+          "pinyin": "Qǐngwèn, fāpiào fā dào nǎge yóuxiāng?",
+          "translation_vi": "Xin hỏi hóa đơn gửi vào email nào?",
+          "hint_vi": "Gợi ý: 请发到我的公司邮箱，谢谢。(Vui lòng gửi vào email công ty tôi, cảm ơn.)"
+        }
+      ]
+    }
+  ],
+  "zhVocab": [
+    {
+      "id": "zh-voc-001",
+      "language": "zh",
+      "term": "公司",
+      "pronunciation": "gōngsī",
+      "tone_pattern": "Thanh 1 + Thanh 1",
+      "meaning_vi": "công ty",
+      "word_type": "danh từ",
+      "example_sentence": "我在一家会计公司工作。",
+      "example_pinyin": "Wǒ zài yì jiā kuàijì gōngsī gōngzuò.",
+      "example_translation_vi": "Tôi làm việc tại một công ty kế toán.",
+      "collocations": [
+        "去公司 (đến công ty)",
+        "大公司 (công ty lớn)",
+        "跨国公司 (công ty đa quốc gia)"
+      ],
+      "synonyms": [
+        "企业 (qǐyè - doanh nghiệp)"
+      ],
+      "antonyms": [],
+      "common_mistakes": "Lượng từ của 公司 là 家 (jiā): 一家公司, không dùng 个 (gè).",
+      "usage_context": "Dùng hàng ngày khi giới thiệu nơi làm việc và giao tiếp công sở.",
+      "topic": "Office",
+      "level": "HSK1"
+    },
+    {
+      "id": "zh-voc-002",
+      "language": "zh",
+      "term": "工作",
+      "pronunciation": "gōngzuò",
+      "tone_pattern": "Thanh 1 + Thanh 4",
+      "meaning_vi": "công việc; làm việc",
+      "word_type": "danh từ / động từ",
+      "example_sentence": "我每天工作八个小时。",
+      "example_pinyin": "Wǒ měitiān gōngzuò bā ge xiǎoshí.",
+      "example_translation_vi": "Mỗi ngày tôi làm việc 8 tiếng.",
+      "collocations": [
+        "找工作 (tìm việc)",
+        "工作时间 (giờ làm việc)",
+        "工作顺利 (công việc thuận lợi)"
+      ],
+      "synonyms": [
+        "上班 (shàngbān - đi làm)"
+      ],
+      "antonyms": [
+        "休息 (xiūxi - nghỉ ngơi)"
+      ],
+      "common_mistakes": "Chú ý thanh 4 ở chữ 作 (zuò) cần hạ giọng dứt khoát.",
+      "usage_context": "Giới thiệu nghề nghiệp, hỏi thăm đồng nghiệp, trao đổi lịch làm việc.",
+      "topic": "Work",
+      "level": "HSK1"
+    },
+    {
+      "id": "zh-voc-003",
+      "language": "zh",
+      "term": "银行",
+      "pronunciation": "yínháng",
+      "tone_pattern": "Thanh 2 + Thanh 2",
+      "meaning_vi": "ngân hàng",
+      "word_type": "danh từ",
+      "example_sentence": "下午我要去银行办转账。",
+      "example_pinyin": "Xiàwǔ wǒ yào qù yínháng bàn zhuǎnzhàng.",
+      "example_translation_vi": "Buổi chiều tôi cần ra ngân hàng làm thủ tục chuyển khoản.",
+      "collocations": [
+        "银行卡 (thẻ ngân hàng)",
+        "银行账户 (tài khoản ngân hàng)",
+        "网上银行 (ngân hàng trực tuyến)"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "common_mistakes": "Chữ 行 là chữ đa âm: trong 银行 đọc là háng (ngành/hàng), KHÔNG đọc là xíng.",
+      "usage_context": "Giao dịch tài chính, thanh toán, mở tài khoản, chuyển khoản.",
+      "topic": "Banking",
+      "level": "HSK2"
+    },
+    {
+      "id": "zh-voc-004",
+      "language": "zh",
+      "term": "发票",
+      "pronunciation": "fāpiào",
+      "tone_pattern": "Thanh 1 + Thanh 4",
+      "meaning_vi": "hóa đơn (hóa đơn thuế / VAT)",
+      "word_type": "danh từ",
+      "example_sentence": "请问，可以开发票吗？",
+      "example_pinyin": "Qǐngwèn, kěyǐ kāi fāpiào ma?",
+      "example_translation_vi": "Xin hỏi, có thể xuất hóa đơn không ạ?",
+      "collocations": [
+        "开发票 (xuất hóa đơn)",
+        "电子发票 (hóa đơn điện tử)",
+        "发票号码 (số hóa đơn)"
+      ],
+      "synonyms": [
+        "账单 (zhàngdān - bảng kê thanh toán)"
+      ],
+      "antonyms": [],
+      "common_mistakes": "Động từ đi với 发票 là 开 (kāi - xuất/viết hóa đơn): 开发票, không dùng 做发票.",
+      "usage_context": "Cực kỳ thông dụng khi mua hàng, công tác hoặc làm kế toán với đối tác Trung Quốc.",
+      "topic": "Accounting",
+      "level": "HSK3"
+    },
+    {
+      "id": "zh-voc-005",
+      "language": "zh",
+      "term": "转账",
+      "pronunciation": "zhuǎnzhàng",
+      "tone_pattern": "Thanh 3 + Thanh 4",
+      "meaning_vi": "chuyển khoản",
+      "word_type": "động từ / danh từ",
+      "example_sentence": "我们已经通过银行转账付款了。",
+      "example_pinyin": "Wǒmen yǐjīng tōngguò yínháng zhuǎnzhàng fùkuǎn le.",
+      "example_translation_vi": "Chúng tôi đã thanh toán qua chuyển khoản ngân hàng rồi.",
+      "collocations": [
+        "银行转账 (chuyển khoản ngân hàng)",
+        "确认转账 (xác nhận chuyển khoản)"
+      ],
+      "synonyms": [
+        "汇款 (huìkuǎn - chuyển tiền/kiều hối)"
+      ],
+      "antonyms": [
+        "现金 (xiànjīn - tiền mặt)"
+      ],
+      "common_mistakes": "Đọc rõ âm uốn lưỡi zh cho cả hai chữ zhuǎn-zhàng.",
+      "usage_context": "Trao đổi thanh toán với nhà cung cấp, khách hàng, ngân hàng.",
+      "topic": "Banking",
+      "level": "HSK3"
+    },
+    {
+      "id": "zh-voc-006",
+      "language": "zh",
+      "term": "会计",
+      "pronunciation": "kuàijì",
+      "tone_pattern": "Thanh 4 + Thanh 4",
+      "meaning_vi": "kế toán, nhân viên kế toán",
+      "word_type": "danh từ",
+      "example_sentence": "我是公司的财务会计。",
+      "example_pinyin": "Wǒ shì gōngsī de cáiwù kuàijì.",
+      "example_translation_vi": "Tôi là kế toán tài chính của công ty.",
+      "collocations": [
+        "财务会计 (kế toán tài chính)",
+        "会计师 (kế toán viên)",
+        "会计报表 (báo cáo kế toán)"
+      ],
+      "synonyms": [
+        "财务 (cáiwù - tài chính/kế toán)"
+      ],
+      "antonyms": [],
+      "common_mistakes": "Chữ 会 trong 会计 đọc là kuài (thanh 4), TUYỆT ĐỐI KHÔNG đọc là huì!",
+      "usage_context": "Giới thiệu nghề nghiệp và trao đổi nghiệp vụ kế toán.",
+      "topic": "Accounting",
+      "level": "HSK3"
+    },
+    {
+      "id": "zh-voc-007",
+      "language": "zh",
+      "term": "预算",
+      "pronunciation": "yùsuàn",
+      "tone_pattern": "Thanh 4 + Thanh 4",
+      "meaning_vi": "ngân sách, dự toán",
+      "word_type": "danh từ",
+      "example_sentence": "这个项目的预算已经批准了。",
+      "example_pinyin": "Zhège xiàngmù de yùsuàn yǐjīng pīzhǔn le.",
+      "example_translation_vi": "Ngân sách của dự án này đã được phê duyệt rồi.",
+      "collocations": [
+        "年度预算 (ngân sách năm)",
+        "超出预算 (vượt ngân sách)",
+        "做预算 (lập ngân sách)"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "common_mistakes": "Chú ý chữ 预 đọc tròn môi yù, khác với yì.",
+      "usage_context": "Họp tài chính, lập kế hoạch chi tiêu và báo cáo sếp.",
+      "topic": "Finance",
+      "level": "HSK3"
+    },
+    {
+      "id": "zh-voc-008",
+      "language": "zh",
+      "term": "报告",
+      "pronunciation": "bàogào",
+      "tone_pattern": "Thanh 4 + Thanh 4",
+      "meaning_vi": "báo cáo",
+      "word_type": "danh từ / động từ",
+      "example_sentence": "请把月度财务报告发给我。",
+      "example_pinyin": "Qǐng bǎ yuèdù cáiwù bàogào fā gěi wǒ.",
+      "example_translation_vi": "Vui lòng gửi báo cáo tài chính hàng tháng cho tôi.",
+      "collocations": [
+        "财务报告 (báo cáo tài chính)",
+        "写报告 (viết báo cáo)",
+        "提交报告 (nộp báo cáo)"
+      ],
+      "synonyms": [
+        "报表 (bàobiǎo - biểu mẫu báo cáo)"
+      ],
+      "antonyms": [],
+      "common_mistakes": "Hai thanh 4 liền nhau (bào-gào) cần đọc rõ, dứt khoát từng âm.",
+      "usage_context": "Email công việc, họp định kỳ với quản lý.",
+      "topic": "Office",
+      "level": "HSK2"
+    },
+    {
+      "id": "zh-voc-009",
+      "language": "zh",
+      "term": "确认",
+      "pronunciation": "quèrèn",
+      "tone_pattern": "Thanh 4 + Thanh 4",
+      "meaning_vi": "xác nhận",
+      "word_type": "động từ",
+      "example_sentence": "收到邮件后请回复确认。",
+      "example_pinyin": "Shōudào yóujiàn hòu qǐng huífù quèrèn.",
+      "example_translation_vi": "Sau khi nhận được email vui lòng trả lời xác nhận.",
+      "collocations": [
+        "确认时间 (xác nhận thời gian)",
+        "确认收款 (xác nhận đã nhận tiền)",
+        "再次确认 (xác nhận lại lần nữa)"
+      ],
+      "synonyms": [
+        "确定 (quèdìng - xác định chắc chắn)"
+      ],
+      "antonyms": [
+        "取消 (qǔxiāo - hủy bỏ)"
+      ],
+      "common_mistakes": "Âm q trong què phải bật hơi và tròn môi (q-üe).",
+      "usage_context": "Dùng rất thường xuyên trong WeChat công việc và email với khách hàng.",
+      "topic": "Customer communication",
+      "level": "HSK3"
+    },
+    {
+      "id": "zh-voc-010",
+      "language": "zh",
+      "term": "客户",
+      "pronunciation": "kèhù",
+      "tone_pattern": "Thanh 4 + Thanh 4",
+      "meaning_vi": "khách hàng",
+      "word_type": "danh từ",
+      "example_sentence": "今天下午我们要和重要客户开会。",
+      "example_pinyin": "Jīntiān xiàwǔ wǒmen yào hé zhòngyào kèhù kāihuì.",
+      "example_translation_vi": "Chiều nay chúng tôi cần họp với khách hàng quan trọng.",
+      "collocations": [
+        "老客户 (khách hàng lâu năm)",
+        "客户服务 (chăm sóc khách hàng)",
+        "联系客户 (liên hệ khách hàng)"
+      ],
+      "synonyms": [
+        "顾客 (gùkè - khách mua lẻ tại cửa hàng)"
+      ],
+      "antonyms": [
+        "供应商 (gōngyìngshāng - nhà cung cấp)"
+      ],
+      "common_mistakes": "Trong kinh doanh B2B / văn phòng dùng 客户; ở cửa hàng/nhà hàng hay dùng 顾客.",
+      "usage_context": "Giao tiếp kinh doanh, đàm phán, chăm sóc đối tác.",
+      "topic": "Business",
+      "level": "HSK2"
+    },
+    {
+      "id": "zh-voc-011",
+      "language": "zh",
+      "term": "邮件",
+      "pronunciation": "yóujiàn",
+      "tone_pattern": "Thanh 2 + Thanh 4",
+      "meaning_vi": "email, thư điện tử",
+      "word_type": "danh từ",
+      "example_sentence": "我刚刚给你发了一封邮件。",
+      "example_pinyin": "Wǒ gānggāng gěi nǐ fā le yì fēng yóujiàn.",
+      "example_translation_vi": "Tôi vừa mới gửi cho bạn một bức email.",
+      "collocations": [
+        "发邮件 (gửi email)",
+        "查收邮件 (kiểm tra nhận email)",
+        "附件 (fùjiàn - tệp đính kèm)"
+      ],
+      "synonyms": [
+        "电子邮件 (diànzǐ yóujiàn)"
+      ],
+      "antonyms": [],
+      "common_mistakes": "Lượng từ chuẩn cho 邮件 là 封 (fēng): 一封邮件.",
+      "usage_context": "Mọi tình huống trao đổi thư từ công việc.",
+      "topic": "Office",
+      "level": "HSK2"
+    },
+    {
+      "id": "zh-voc-012",
+      "language": "zh",
+      "term": "开会",
+      "pronunciation": "kāihuì",
+      "tone_pattern": "Thanh 1 + Thanh 4",
+      "meaning_vi": "họp, tổ chức cuộc họp",
+      "word_type": "động từ ly hợp",
+      "example_sentence": "经理正在开会，请稍等。",
+      "example_pinyin": "Jīnglǐ zhèngzài kāihuì, qǐng shāoděng.",
+      "example_translation_vi": "Giám đốc đang họp, xin vui lòng đợi một lát.",
+      "collocations": [
+        "开一个会 (họp một cuộc)",
+        "视频会议 (họp trực tuyến)",
+        "参加会议 (tham dự cuộc họp)"
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "散会 (sànhuì - tan họp)"
+      ],
+      "common_mistakes": "开会 là động từ ly hợp, không nói \"开会一个小时\" mà nói \"开一个小时的会\".",
+      "usage_context": "Thông báo lịch họp, hẹn giờ trao đổi công việc.",
+      "topic": "Office",
+      "level": "HSK2"
+    },
+    {
+      "id": "zh-voc-013",
+      "language": "zh",
+      "term": "时间",
+      "pronunciation": "shíjiān",
+      "tone_pattern": "Thanh 2 + Thanh 1",
+      "meaning_vi": "thời gian",
+      "word_type": "danh từ",
+      "example_sentence": "请问你明天上午有时间吗？",
+      "example_pinyin": "Qǐngwèn nǐ míngtiān shàngwǔ yǒu shíjiān ma?",
+      "example_translation_vi": "Xin hỏi sáng mai bạn có thời gian không?",
+      "collocations": [
+        "有时间 (có thời gian)",
+        "按时间 (đúng thời gian)",
+        "节约时间 (tiết kiệm thời gian)"
+      ],
+      "synonyms": [
+        "空 (kòng - rảnh)"
+      ],
+      "antonyms": [],
+      "common_mistakes": "Trong tiếng Trung, trạng ngữ thời gian đặt TRƯỚC động từ: 明天上午 + 有时间.",
+      "usage_context": "Hẹn lịch gặp, hỏi thăm trong đời sống và công việc.",
+      "topic": "Daily life",
+      "level": "HSK1"
+    },
+    {
+      "id": "zh-voc-014",
+      "language": "zh",
+      "term": "谢谢",
+      "pronunciation": "xièxie",
+      "tone_pattern": "Thanh 4 + Thanh nhẹ",
+      "meaning_vi": "cảm ơn",
+      "word_type": "động từ",
+      "example_sentence": "非常感谢你的帮助，谢谢！",
+      "example_pinyin": "Fēicháng gǎnxiè nǐ de bāngzhù, xièxie!",
+      "example_translation_vi": "Vô cùng cảm ơn sự giúp đỡ của bạn, cảm ơn nhé!",
+      "collocations": [
+        "非常感谢 (vô cùng cảm ơn)",
+        "谢谢合作 (cảm ơn sự hợp tác)"
+      ],
+      "synonyms": [
+        "感谢 (gǎnxiè - cảm tạ, trang trọng hơn)"
+      ],
+      "antonyms": [],
+      "common_mistakes": "Chữ 谢 thứ hai đọc thanh nhẹ, ngắn và không nhấn mạnh.",
+      "usage_context": "Giao tiếp hàng ngày và kết thúc cuộc trao đổi lịch sự.",
+      "topic": "Social communication",
+      "level": "HSK1"
+    },
+    {
+      "id": "zh-voc-015",
+      "language": "zh",
+      "term": "多少钱",
+      "pronunciation": "duōshao qián",
+      "tone_pattern": "Thanh 1 + Thanh nhẹ + Thanh 2",
+      "meaning_vi": "bao nhiêu tiền",
+      "word_type": "cụm nghi vấn",
+      "example_sentence": "请问这个一共多少钱？",
+      "example_pinyin": "Qǐngwèn zhège yígòng duōshao qián?",
+      "example_translation_vi": "Xin hỏi cái này tổng cộng bao nhiêu tiền?",
+      "collocations": [
+        "一共多少钱 (tổng cộng bao nhiêu tiền)",
+        "便宜一点 (rẻ hơn một chút)"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "common_mistakes": "Lưu ý biến điệu 一共 đọc là yígòng (thanh 2 + thanh 4).",
+      "usage_context": "Mua sắm, hỏi báo giá, đi công tác tại Trung Quốc.",
+      "topic": "Shopping",
+      "level": "HSK1"
+    },
+    {
+      "id": "zh-voc-016",
+      "language": "zh",
+      "term": "帮助",
+      "pronunciation": "bāngzhù",
+      "tone_pattern": "Thanh 1 + Thanh 4",
+      "meaning_vi": "giúp đỡ, sự hỗ trợ",
+      "word_type": "động từ / danh từ",
+      "example_sentence": "如果有什么问题，我可以帮你。",
+      "example_pinyin": "Rúguǒ yǒu shénme wèntí, wǒ kěyǐ bāng nǐ.",
+      "example_translation_vi": "Nếu có vấn đề gì, tôi có thể giúp bạn.",
+      "collocations": [
+        "互相帮助 (giúp đỡ lẫn nhau)",
+        "需要帮助 (cần giúp đỡ)"
+      ],
+      "synonyms": [
+        "帮忙 (bāngmáng - giúp một tay)"
+      ],
+      "antonyms": [],
+      "common_mistakes": "Không nói \"帮忙我\"; phải nói \"帮我\" hoặc \"帮助我\" (vì 帮忙 là động từ ly hợp).",
+      "usage_context": "Hỗ trợ đồng nghiệp, chăm sóc khách hàng, giao tiếp hàng ngày.",
+      "topic": "Customer communication",
+      "level": "HSK2"
+    }
+  ],
+  "enGrammar": [
+    {
+      "id": "en-gram-a1-present-simple",
+      "language": "en",
+      "level": "A1",
+      "order_index": 1,
+      "title": "Thì Hiện tại đơn & Phản xạ công việc hàng ngày",
+      "summary_vi": "Diễn tả công việc lặp đi lặp lại, thói quen, lịch trình và sự thật trong môi trường văn phòng.",
+      "theory_vi": "Thì Hiện tại đơn (Present Simple) là nền tảng để giới thiệu công việc, mô tả quy trình kế toán – tài chính và thói quen hằng ngày. Lưu ý đặc biệt với ngôi thứ 3 số ít (he / she / it / tên công ty) phải thêm -s hoặc -es vào động từ.",
+      "structure": "(+) S + V(s/es) + O\n(-) S + do/does + not + V(nguyên mẫu)\n(?) Do/Does + S + V(nguyên mẫu)?",
+      "usage_vi": [
+        "Mô tả nhiệm vụ công việc cố định hàng ngày/hàng tháng.",
+        "Diễn tả sự thật, chính sách công ty hoặc quy trình chuẩn.",
+        "Nói về lịch họp, lịch chuyến bay cố định."
+      ],
+      "examples": [
+        {
+          "target": "I prepare the monthly expense report every Friday.",
+          "translation_vi": "Tôi chuẩn bị báo cáo chi phí hàng tháng vào mỗi thứ Sáu."
+        },
+        {
+          "target": "Our finance team checks all invoices before payment.",
+          "translation_vi": "Đội tài chính của chúng tôi kiểm tra toàn bộ hóa đơn trước khi thanh toán."
+        },
+        {
+          "target": "Does the bank open on Saturday morning?",
+          "translation_vi": "Ngân hàng có mở cửa vào sáng thứ Bảy không?"
+        }
+      ],
+      "comparisons": [
+        {
+          "confused_with": "Hiện tại tiếp diễn (Present Continuous)",
+          "difference_vi": "Hiện tại đơn nói về việc lặp lại theo quy trình; Hiện tại tiếp diễn nói về việc đang diễn ra ngay lúc nói hoặc kế hoạch tạm thời.",
+          "wrong_example": "I am checking invoices every morning.",
+          "right_example": "I check invoices every morning."
+        },
+        {
+          "confused_with": "Lỗi dùng \"very\" trực tiếp trước động từ",
+          "difference_vi": "Người Việt hay dịch \"rất thích\" thành \"very like\". Trong tiếng Anh, dùng \"really like\" hoặc \"like ... very much\".",
+          "wrong_example": "I very like my job.",
+          "right_example": "I really like my job."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "en-g1-ex1",
+          "type": "mcq",
+          "prompt": "Our accountant ___ the bank statements at the end of every month.",
+          "options": [
+            "reconcile",
+            "reconciles",
+            "reconciling",
+            "is reconcile"
+          ],
+          "answer": "reconciles",
+          "explanation_vi": "\"Our accountant\" là ngôi thứ 3 số ít nên động từ cần thêm -s: reconciles."
+        },
+        {
+          "id": "en-g1-ex2",
+          "type": "correction",
+          "prompt": "Sửa câu sai: \"She don’t work on Sundays.\"",
+          "answer": "She doesn't work on Sundays.",
+          "explanation_vi": "Chủ ngữ \"She\" đi với trợ động từ phủ định \"doesn’t\" (does not), không dùng \"don’t\"."
+        }
+      ],
+      "test_questions": [
+        {
+          "id": "en-g1-t1",
+          "type": "mcq",
+          "prompt": "Which sentence is natural and grammatically correct?",
+          "options": [
+            "I very like working with numbers.",
+            "I really like working with numbers.",
+            "I am really liking working with numbers.",
+            "I really likes working with numbers."
+          ],
+          "answer": "I really like working with numbers.",
+          "explanation_vi": "Không dùng \"very\" trước động từ \"like\", và \"like\" là động từ chỉ trạng thái không chia tiếp diễn."
+        },
+        {
+          "id": "en-g1-t2",
+          "type": "mcq",
+          "prompt": "___ your manager review the budget every quarter?",
+          "options": [
+            "Do",
+            "Does",
+            "Is",
+            "Are"
+          ],
+          "answer": "Does",
+          "explanation_vi": "Câu hỏi với động từ thường \"review\" và chủ ngữ số ít \"your manager\" dùng \"Does\"."
+        }
+      ]
+    },
+    {
+      "id": "en-gram-a2-past-vs-present-perfect",
+      "language": "en",
+      "level": "A2",
+      "order_index": 2,
+      "title": "Quá khứ đơn vs Hiện tại hoàn thành trong báo cáo công việc",
+      "summary_vi": "Phân biệt chính xác khi báo cáo việc đã xong (có mốc thời gian rõ vs nhấn mạnh kết quả hiện tại).",
+      "theory_vi": "Trong email và họp công việc, người Việt thường nhầm lẫn giữa Past Simple (V2/ed) và Present Perfect (have/has + V3). Quy tắc vàng: có mốc thời gian cụ thể đã kết thúc (yesterday, last week, in 2024) -> bắt buộc dùng Quá khứ đơn. Không nêu thời điểm cụ thể, chỉ báo cáo kết quả đến hiện tại (already, yet, just, so far) -> dùng Hiện tại hoàn thành.",
+      "structure": "Past Simple: S + V2/ed (+ mốc thời gian cụ thể)\nPresent Perfect: S + have/has + V3/ed (nhấn mạnh kết quả hiện tại)",
+      "usage_vi": [
+        "Dùng Present Perfect khi báo cáo: \"Tôi đã gửi hóa đơn rồi\" (I have sent the invoice).",
+        "Dùng Past Simple khi nêu rõ thời điểm: \"Tôi đã gửi hóa đơn sáng hôm qua\" (I sent the invoice yesterday morning)."
+      ],
+      "examples": [
+        {
+          "target": "I have already attached the updated financial report.",
+          "translation_vi": "Tôi đã đính kèm báo cáo tài chính cập nhật rồi."
+        },
+        {
+          "target": "I sent the payment confirmation yesterday afternoon.",
+          "translation_vi": "Tôi đã gửi xác nhận thanh toán vào chiều hôm qua."
+        },
+        {
+          "target": "Have you received our quotation yet?",
+          "translation_vi": "Bạn đã nhận được bảng báo giá của chúng tôi chưa?"
+        }
+      ],
+      "comparisons": [
+        {
+          "confused_with": "Dùng Hiện tại hoàn thành kèm mốc thời gian quá khứ",
+          "difference_vi": "Không bao giờ kết hợp \"have/has + V3\" với \"yesterday\", \"last month\", \"two days ago\".",
+          "wrong_example": "I have sent the email yesterday.",
+          "right_example": "I sent the email yesterday."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "en-g2-ex1",
+          "type": "mcq",
+          "prompt": "We ___ the Q3 audit last Friday.",
+          "options": [
+            "have completed",
+            "completed",
+            "complete",
+            "were complete"
+          ],
+          "answer": "completed",
+          "explanation_vi": "Có mốc thời gian cụ thể đã kết thúc \"last Friday\" nên dùng Quá khứ đơn \"completed\"."
+        },
+        {
+          "id": "en-g2-ex2",
+          "type": "mcq",
+          "prompt": "I ___ the bank transfer just now, so please check your account.",
+          "options": [
+            "have made",
+            "make",
+            "am making",
+            "making"
+          ],
+          "answer": "have made",
+          "explanation_vi": "Nhấn mạnh hành động vừa hoàn tất và ảnh hưởng đến hiện tại (hãy kiểm tra tài khoản)."
+        }
+      ],
+      "test_questions": [
+        {
+          "id": "en-g2-t1",
+          "type": "mcq",
+          "prompt": "Choose the correct email sentence:",
+          "options": [
+            "I have transferred the money two days ago.",
+            "I transferred the money two days ago.",
+            "I did transferred the money two days ago.",
+            "I transfer the money two days ago."
+          ],
+          "answer": "I transferred the money two days ago.",
+          "explanation_vi": "\"two days ago\" là mốc quá khứ đã kết thúc -> bắt buộc dùng Quá khứ đơn."
+        },
+        {
+          "id": "en-g2-t2",
+          "type": "mcq",
+          "prompt": "___ the client confirmed the delivery date yet?",
+          "options": [
+            "Did",
+            "Does",
+            "Has",
+            "Have"
+          ],
+          "answer": "Has",
+          "explanation_vi": "\"yet\" thường đi với Hiện tại hoàn thành; \"the client\" số ít nên dùng \"Has\"."
+        }
+      ]
+    },
+    {
+      "id": "en-gram-b1-polite-requests",
+      "language": "en",
+      "level": "B1",
+      "order_index": 3,
+      "title": "Câu yêu cầu & đề nghị lịch sự trong giao tiếp công việc",
+      "summary_vi": "Nâng cấp câu giao tiếp từ mệnh lệnh thô cứng sang phong thái chuyên nghiệp với khách hàng & sếp.",
+      "theory_vi": "Người mới học hay dùng câu mệnh lệnh trực tiếp như \"Send me the file\" hoặc \"I want to ask...\". Trong môi trường kinh doanh quốc tế, hãy dùng các cấu trúc \"Could you...?\", \"Would you mind + V-ing?\", \"I would appreciate it if you could...\" để vừa rõ ràng vừa lịch sự.",
+      "structure": "Could you please + V(nguyên mẫu)?\nWould you mind + V-ing?\nI would appreciate it if you could + V(nguyên mẫu).",
+      "usage_vi": [
+        "Nhờ đồng nghiệp hoặc khách hàng gửi chứng từ, hóa đơn.",
+        "Đề nghị dời lịch họp hoặc làm rõ điều khoản thanh toán.",
+        "Viết email phản hồi chuyên nghiệp, tránh gây cảm giác ra lệnh."
+      ],
+      "examples": [
+        {
+          "target": "Could you please clarify the tax amount on this invoice?",
+          "translation_vi": "Bạn vui lòng làm rõ số tiền thuế trên hóa đơn này giúp tôi được không?"
+        },
+        {
+          "target": "Would you mind sending the revised budget by 4 p.m.?",
+          "translation_vi": "Bạn có phiền gửi ngân sách đã chỉnh sửa trước 4 giờ chiều không?"
+        },
+        {
+          "target": "I would appreciate it if you could confirm receipt of this email.",
+          "translation_vi": "Tôi sẽ rất cảm kích nếu bạn có thể xác nhận đã nhận được email này."
+        }
+      ],
+      "comparisons": [
+        {
+          "confused_with": "Would you mind + to V",
+          "difference_vi": "Sau \"Would you mind\" phải dùng V-ing (hoặc if + mệnh đề), không dùng \"to V\".",
+          "wrong_example": "Would you mind to send me the report?",
+          "right_example": "Would you mind sending me the report?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "en-g3-ex1",
+          "type": "mcq",
+          "prompt": "Would you mind ___ the updated spreadsheet before our meeting?",
+          "options": [
+            "share",
+            "to share",
+            "sharing",
+            "shared"
+          ],
+          "answer": "sharing",
+          "explanation_vi": "Cấu trúc chuẩn là \"Would you mind + V-ing?\"."
+        },
+        {
+          "id": "en-g3-ex2",
+          "type": "mcq",
+          "prompt": "Which request sounds most professional to a client?",
+          "options": [
+            "Give me the invoice today.",
+            "You must send me the invoice now.",
+            "Could you please send the invoice by the end of the day?",
+            "I want you send the invoice today."
+          ],
+          "answer": "Could you please send the invoice by the end of the day?",
+          "explanation_vi": "\"Could you please... by the end of the day?\" vừa rõ deadline vừa giữ thái độ lịch sự."
+        }
+      ],
+      "test_questions": [
+        {
+          "id": "en-g3-t1",
+          "type": "mcq",
+          "prompt": "I would appreciate it if you ___ confirm the transfer details.",
+          "options": [
+            "can",
+            "could",
+            "will",
+            "must"
+          ],
+          "answer": "could",
+          "explanation_vi": "Câu điều kiện lịch sự \"would appreciate it if you could + V\"."
+        },
+        {
+          "id": "en-g3-t2",
+          "type": "mcq",
+          "prompt": "Choose the grammatically correct sentence:",
+          "options": [
+            "Could you please to check the numbers?",
+            "Could you please checking the numbers?",
+            "Could you please check the numbers?",
+            "Could you please checked the numbers?"
+          ],
+          "answer": "Could you please check the numbers?",
+          "explanation_vi": "Sau modal verb \"Could\" luôn là động từ nguyên mẫu không \"to\"."
+        }
+      ]
+    },
+    {
+      "id": "en-gram-b1-conditionals-business",
+      "language": "en",
+      "level": "B1",
+      "order_index": 4,
+      "title": "Câu điều kiện loại 1 & 2 trong đàm phán và lập kế hoạch",
+      "summary_vi": "Diễn đạt điều kiện thanh toán, phương án dự phòng và giả định trong kinh doanh.",
+      "theory_vi": "Câu điều kiện loại 1 nói về tình huống có thật, khả năng cao xảy ra (If + hiện tại đơn, S + will/can + V). Câu điều kiện loại 2 nói về giả định không có thật ở hiện tại hoặc lời đề xuất mềm mỏng (If + quá khứ đơn, S + would + V).",
+      "structure": "Loại 1: If + S + V(hiện tại đơn), S + will/can + V\nLoại 2: If + S + V(quá khứ đơn), S + would/could + V",
+      "usage_vi": [
+        "Thương lượng chiết khấu, thời hạn thanh toán với khách hàng.",
+        "Đề xuất giải pháp cải thiện quy trình làm việc."
+      ],
+      "examples": [
+        {
+          "target": "If you pay within seven days, we can offer a 3% discount.",
+          "translation_vi": "Nếu quý khách thanh toán trong vòng 7 ngày, chúng tôi có thể giảm 3%."
+        },
+        {
+          "target": "If we automated this report, we would save five hours every week.",
+          "translation_vi": "Nếu chúng ta tự động hóa báo cáo này, chúng ta sẽ tiết kiệm được 5 giờ mỗi tuần."
+        }
+      ],
+      "comparisons": [
+        {
+          "confused_with": "Dùng \"will\" ngay trong mệnh đề If",
+          "difference_vi": "Trong mệnh đề điều kiện bắt đầu bằng If (loại 1), dùng thì Hiện tại đơn, KHÔNG dùng \"will\".",
+          "wrong_example": "If you will send the invoice today, I will process it.",
+          "right_example": "If you send the invoice today, I will process it."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "en-g4-ex1",
+          "type": "mcq",
+          "prompt": "If the client ___ the payment today, we will ship the order tomorrow.",
+          "options": [
+            "will confirm",
+            "confirms",
+            "confirmed",
+            "confirming"
+          ],
+          "answer": "confirms",
+          "explanation_vi": "Mệnh đề If loại 1 dùng Hiện tại đơn; chủ ngữ \"the client\" số ít -> \"confirms\"."
+        }
+      ],
+      "test_questions": [
+        {
+          "id": "en-g4-t1",
+          "type": "mcq",
+          "prompt": "If we ___ our operating expenses by 10%, our cash flow would improve.",
+          "options": [
+            "reduce",
+            "reduced",
+            "will reduce",
+            "reducing"
+          ],
+          "answer": "reduced",
+          "explanation_vi": "Mệnh đề chính dùng \"would improve\" (loại 2) nên mệnh đề If dùng Quá khứ đơn \"reduced\"."
+        }
+      ]
+    }
+  ],
+  "enListening": [
+    {
+      "id": "en-list-01",
+      "language": "en",
+      "level": "A1",
+      "topic": "Office",
+      "subtype": "dictation",
+      "title": "Nghe chép chính tả: Xác nhận lịch họp",
+      "audio_script": "Please send me the updated schedule before three o’clock.",
+      "translation_vi": "Vui lòng gửi cho tôi lịch trình đã cập nhật trước 3 giờ."
+    },
+    {
+      "id": "en-list-02",
+      "language": "en",
+      "level": "A2",
+      "topic": "Accounting",
+      "subtype": "fill_blank",
+      "title": "Nghe và điền từ: Thanh toán hóa đơn",
+      "audio_script": "We need to check the invoice number before we process the bank transfer.",
+      "translation_vi": "Chúng ta cần kiểm tra số hóa đơn trước khi thực hiện chuyển khoản ngân hàng.",
+      "blank_sentence": "We need to check the ___ number before we process the bank transfer.",
+      "blank_answer": "invoice"
+    },
+    {
+      "id": "en-list-03",
+      "language": "en",
+      "level": "A2",
+      "topic": "Customer communication",
+      "subtype": "dialogue",
+      "title": "Hội thoại: Khách hàng hỏi tiến độ thanh toán",
+      "audio_script": "Client: Good morning, Minh. I am calling to follow up on invoice number 408. Minh: Good morning! Thank you for calling. I checked with our accounting team this morning. The bank transfer is scheduled for tomorrow afternoon. Client: Great, could you email me the receipt once it is done? Minh: Of course, I will send it right away.",
+      "translation_vi": "Khách hàng: Chào buổi sáng Minh. Tôi gọi để hỏi thăm tiến độ hóa đơn số 408. Minh: Chào buổi sáng! Cảm ơn bạn đã gọi. Tôi đã kiểm tra với bộ phận kế toán sáng nay. Lệnh chuyển khoản được xếp lịch vào chiều mai. Khách hàng: Tuyệt quá, bạn gửi email biên lai cho tôi ngay khi xong nhé? Minh: Tất nhiên rồi, tôi sẽ gửi ngay lập tức.",
+      "questions": [
+        {
+          "question": "When is the bank transfer scheduled?",
+          "options": [
+            "This morning",
+            "Tomorrow afternoon",
+            "Next Friday",
+            "Yesterday"
+          ],
+          "answer": "Tomorrow afternoon",
+          "explanation_vi": "Minh nói: \"The bank transfer is scheduled for tomorrow afternoon.\""
+        },
+        {
+          "question": "What does the client ask Minh to email?",
+          "options": [
+            "A new quotation",
+            "The annual budget",
+            "The receipt",
+            "The contract"
+          ],
+          "answer": "The receipt",
+          "explanation_vi": "Khách hàng hỏi: \"could you email me the receipt once it is done?\""
+        }
+      ]
+    },
+    {
+      "id": "en-list-04",
+      "language": "en",
+      "level": "B1",
+      "topic": "Finance",
+      "subtype": "summary",
+      "title": "Nghe đoạn văn & tóm tắt: Quản lý dòng tiền quý 3",
+      "audio_script": "In the third quarter, our company saw a 10 percent increase in total revenue. However, operating expenses also rose slightly due to higher shipping costs. To maintain healthy cash flow, the finance team recommends sending invoices immediately after delivery and following up on overdue accounts every Monday.",
+      "translation_vi": "Trong quý 3, công ty ghi nhận tổng doanh thu tăng 10%. Tuy nhiên, chi phí vận hành cũng tăng nhẹ do cước vận chuyển cao hơn. Để duy trì dòng tiền lành mạnh, đội tài chính khuyến nghị xuất hóa đơn ngay sau khi giao hàng và theo dõi công nợ quá hạn vào mỗi thứ Hai.",
+      "summary_keywords": [
+        "revenue",
+        "expenses",
+        "cash flow",
+        "invoices",
+        "overdue"
+      ]
+    }
+  ],
+  "enReading": [
+    {
+      "id": "en-read-01",
+      "language": "en",
+      "level": "A2",
+      "topic": "Accounting",
+      "title": "Closing the Monthly Books Smoothly",
+      "paragraphs": [
+        {
+          "text": "At the end of every month, the accounting team has a busy week. First, they collect all receipts and expense reports from each department. Next, they reconcile the bank statements to make sure every transaction matches the company records.",
+          "translation_vi": "Vào cuối mỗi tháng, bộ phận kế toán có một tuần rất bận rộn. Đầu tiên, họ thu thập toàn bộ biên lai và báo cáo chi phí từ từng phòng ban. Tiếp theo, họ đối chiếu sao kê ngân hàng để đảm bảo mọi giao dịch khớp với sổ sách công ty."
+        },
+        {
+          "text": "When departments submit their documents on time, the team can finish the financial report before the deadline. Clear communication helps everyone avoid mistakes and saves hours of extra work.",
+          "translation_vi": "Khi các phòng ban nộp chứng từ đúng hạn, đội ngũ có thể hoàn thành báo cáo tài chính trước hạn chót. Giao tiếp rõ ràng giúp mọi người tránh sai sót và tiết kiệm nhiều giờ làm thêm."
+        }
+      ],
+      "key_vocab": [
+        {
+          "term": "expense report",
+          "pronunciation": "/ɪkˈspens rɪˈpɔːrt/",
+          "meaning_vi": "báo cáo chi phí"
+        },
+        {
+          "term": "reconcile",
+          "pronunciation": "/ˈrekənsaɪl/",
+          "meaning_vi": "đối chiếu, cân khớp"
+        },
+        {
+          "term": "transaction",
+          "pronunciation": "/trænˈzækʃən/",
+          "meaning_vi": "giao dịch"
+        },
+        {
+          "term": "submit on time",
+          "pronunciation": "/səbˈmɪt ɒn taɪm/",
+          "meaning_vi": "nộp đúng hạn"
+        }
+      ],
+      "questions": [
+        {
+          "question": "Why does the accounting team reconcile bank statements?",
+          "options": [
+            "To increase marketing budget",
+            "To make sure every transaction matches company records",
+            "To hire new employees",
+            "To book business flights"
+          ],
+          "answer": "To make sure every transaction matches company records",
+          "explanation_vi": "Đoạn 1 nêu rõ: \"reconcile the bank statements to make sure every transaction matches the company records.\""
+        },
+        {
+          "question": "What helps the team finish the financial report before the deadline?",
+          "options": [
+            "Working on weekends",
+            "Canceling meetings",
+            "Departments submitting documents on time",
+            "Changing banks"
+          ],
+          "answer": "Departments submitting documents on time",
+          "explanation_vi": "Đoạn 2 nói: \"When departments submit their documents on time, the team can finish the financial report before the deadline.\""
+        }
+      ]
+    },
+    {
+      "id": "en-read-02",
+      "language": "en",
+      "level": "B1",
+      "topic": "Business",
+      "title": "Writing Clear Emails to International Clients",
+      "paragraphs": [
+        {
+          "text": "Good business emails do not need complicated vocabulary. In fact, international clients prefer short, clear, and polite messages. Start with a specific subject line so the reader knows the purpose right away.",
+          "translation_vi": "Một email công việc tốt không cần từ vựng cầu kỳ. Thực tế, khách hàng quốc tế thích những thông điệp ngắn gọn, rõ ràng và lịch sự. Hãy bắt đầu bằng dòng tiêu đề cụ thể để người đọc nắm ngay mục đích."
+        },
+        {
+          "text": "Always state the key action clearly: whether you need a confirmation, a revised quotation, or a payment update. Finally, double-check attached files and numbers before clicking send.",
+          "translation_vi": "Luôn nêu rõ hành động chính cần thực hiện: dù bạn cần xác nhận, bảng báo giá chỉnh sửa hay cập nhật thanh toán. Cuối cùng, hãy kiểm tra kỹ tệp đính kèm và các con số trước khi bấm gửi."
+        }
+      ],
+      "key_vocab": [
+        {
+          "term": "subject line",
+          "pronunciation": "/ˈsʌbdʒɪkt laɪn/",
+          "meaning_vi": "dòng tiêu đề email"
+        },
+        {
+          "term": "revised quotation",
+          "pronunciation": "/rɪˈvaɪzd kwəʊˈteɪʃən/",
+          "meaning_vi": "báo giá đã chỉnh sửa"
+        },
+        {
+          "term": "double-check",
+          "pronunciation": "/ˌdʌbl ˈtʃek/",
+          "meaning_vi": "kiểm tra kỹ lại hai lần"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What kind of emails do international clients prefer?",
+          "options": [
+            "Long emails with difficult words",
+            "Short, clear, and polite messages",
+            "Emails without subject lines",
+            "Very informal slang messages"
+          ],
+          "answer": "Short, clear, and polite messages",
+          "explanation_vi": "Đoạn 1: \"international clients prefer short, clear, and polite messages.\""
+        }
+      ]
+    }
+  ],
+  "enWriting": [
+    {
+      "id": "en-write-01",
+      "language": "en",
+      "level": "A1",
+      "writing_type": "reorder",
+      "title": "Sắp xếp từ thành câu công việc hoàn chỉnh",
+      "instruction_vi": "Sắp xếp các cụm từ sau thành câu đề nghị lịch sự đúng ngữ pháp.",
+      "source_prompt": "Sắp xếp lại: send / Could / the / invoice / please / you / today?",
+      "scrambled_words": [
+        "Could",
+        "you",
+        "please",
+        "send",
+        "the",
+        "invoice",
+        "today?"
+      ],
+      "sample_answer": "Could you please send the invoice today?",
+      "key_phrases": [
+        "Could you please",
+        "send the invoice"
+      ]
+    },
+    {
+      "id": "en-write-02",
+      "language": "en",
+      "level": "A2",
+      "writing_type": "vi_to_target",
+      "title": "Dịch Việt – Anh: Nhắc xác nhận chuyển khoản",
+      "instruction_vi": "Dịch câu sau sang tiếng Anh tự nhiên trong môi trường kế toán – văn phòng.",
+      "source_prompt": "Tôi đã đính kèm hóa đơn cập nhật. Bạn vui lòng xác nhận sau khi đã chuyển khoản nhé.",
+      "sample_answer": "I have attached the updated invoice. Could you please confirm once you have made the bank transfer?",
+      "key_phrases": [
+        "attached",
+        "updated invoice",
+        "confirm",
+        "bank transfer"
+      ]
+    },
+    {
+      "id": "en-write-03",
+      "language": "en",
+      "level": "A2",
+      "writing_type": "target_to_vi",
+      "title": "Dịch Anh – Việt: Thông báo chậm phản hồi",
+      "instruction_vi": "Dịch chính xác và tự nhiên sang tiếng Việt công sở.",
+      "source_prompt": "I apologize for the delay in getting back to you. We are reviewing the Q2 budget and will send our feedback by Friday.",
+      "sample_answer": "Tôi xin lỗi vì đã phản hồi bạn chậm trễ. Chúng tôi đang rà soát ngân sách quý 2 và sẽ gửi phản hồi trước thứ Sáu.",
+      "key_phrases": [
+        "xin lỗi",
+        "ngân sách quý 2",
+        "trước thứ Sáu"
+      ]
+    },
+    {
+      "id": "en-write-04",
+      "language": "en",
+      "level": "B1",
+      "writing_type": "email",
+      "title": "Viết email: Hỏi tiến độ thanh toán hóa đơn quá hạn",
+      "instruction_vi": "Viết một email ngắn (50–90 từ) gửi khách hàng để lịch sự nhắc thanh toán hóa đơn #2026-118 đã quá hạn 5 ngày và đề nghị gửi biên lai chuyển khoản.",
+      "source_prompt": "Người nhận: Mr. David Chen. Hóa đơn #2026-118 (USD 2,400), hạn thanh toán 5 ngày trước.",
+      "sample_answer": "Subject: Follow-up on Invoice #2026-118\n\nDear Mr. Chen,\n\nI hope this email finds you well. I am writing to follow up on Invoice #2026-118 for USD 2,400, which was due five days ago.\n\nCould you please let me know the expected payment date? If you have already made the transfer, please share the bank receipt so I can update our records.\n\nThank you for your support.\n\nBest regards,",
+      "key_phrases": [
+        "follow up on",
+        "Invoice",
+        "expected payment date",
+        "receipt"
+      ]
+    },
+    {
+      "id": "en-write-05",
+      "language": "en",
+      "level": "B1",
+      "writing_type": "report",
+      "title": "Viết đoạn báo cáo ngắn: Cập nhật chi phí tháng",
+      "instruction_vi": "Viết đoạn văn 4–5 câu tóm tắt tình hình chi phí văn phòng tháng này: tổng chi phí nằm trong ngân sách, chi phí đi công tác tăng nhẹ 5%, đề xuất đối chiếu sổ sách trước ngày 28.",
+      "source_prompt": "Bao gồm các từ khóa: within budget, travel expenses, reconcile, deadline.",
+      "sample_answer": "Overall, our office spending stayed within budget this month. Although travel expenses increased slightly by 5 percent due to client visits, other operating costs remained stable. To meet our monthly closing deadline, all departments should submit receipts by the 25th so the accounting team can reconcile the accounts before the 28th.",
+      "key_phrases": [
+        "within budget",
+        "travel expenses",
+        "reconcile",
+        "deadline"
+      ]
+    }
+  ],
+  "enSpeaking": [
+    {
+      "id": "en-spk-01",
+      "language": "en",
+      "level": "A1",
+      "drill_type": "shadowing",
+      "title": "Shadowing: Giới thiệu công việc kế toán – tài chính",
+      "scenario_vi": "Nghe kỹ ngữ điệu từng câu và nói đuổi theo ngay sau âm thanh mẫu để giảm dịch trong đầu.",
+      "lines": [
+        {
+          "speaker": "Mẫu",
+          "text": "Hi, I work in finance and accounting.",
+          "translation_vi": "Chào bạn, tôi làm việc trong lĩnh vực tài chính và kế toán."
+        },
+        {
+          "speaker": "Mẫu",
+          "text": "Every week, I review invoices and track our team budget.",
+          "translation_vi": "Mỗi tuần, tôi kiểm tra hóa đơn và theo dõi ngân sách của nhóm."
+        },
+        {
+          "speaker": "Mẫu",
+          "text": "I really enjoy my work because it helps the business grow.",
+          "translation_vi": "Tôi thực sự thích công việc của mình vì nó giúp doanh nghiệp phát triển."
+        }
+      ]
+    },
+    {
+      "id": "en-spk-02",
+      "language": "en",
+      "level": "A2",
+      "drill_type": "short_dialogue",
+      "title": "Hội thoại ngắn: Sắp xếp lịch họp với sếp",
+      "scenario_vi": "Luyện phản xạ trao đổi nhanh về thời gian họp báo cáo tháng.",
+      "lines": [
+        {
+          "speaker": "Sếp",
+          "text": "Do you have time to go over the monthly expenses tomorrow?",
+          "translation_vi": "Ngày mai bạn có thời gian xem qua chi phí tháng không?"
+        },
+        {
+          "speaker": "Bạn (gợi ý)",
+          "text": "Yes, I am free at 10 a.m. Would that work for you?",
+          "translation_vi": "Vâng, tôi rảnh lúc 10 giờ sáng. Giờ đó có tiện cho anh/chị không?",
+          "hint_vi": "Nói khung giờ bạn rảnh + hỏi lại lịch sự bằng \"Would that work for you?\""
+        },
+        {
+          "speaker": "Sếp",
+          "text": "Ten o’clock sounds great. Please bring the bank reconciliation sheet.",
+          "translation_vi": "10 giờ rất ổn. Vui lòng mang theo bảng đối chiếu ngân hàng nhé."
+        }
+      ]
+    },
+    {
+      "id": "en-spk-03",
+      "language": "en",
+      "level": "B1",
+      "drill_type": "rapid_response",
+      "title": "Phản xạ nhanh 5 giây: Câu hỏi văn phòng & khách hàng",
+      "scenario_vi": "Đọc/nghe câu hỏi bất ngờ và bật câu trả lời tiếng Anh trong 5 giây — không dịch từng từ từ tiếng Việt!",
+      "lines": [
+        {
+          "speaker": "Câu hỏi 1",
+          "text": "When can you send me the updated invoice?",
+          "translation_vi": "Khi nào bạn có thể gửi tôi hóa đơn cập nhật?",
+          "hint_vi": "Gợi ý: I can send it to you by 3 p.m. today."
+        },
+        {
+          "speaker": "Câu hỏi 2",
+          "text": "Why is this month’s travel expense higher than usual?",
+          "translation_vi": "Tại sao chi phí công tác tháng này cao hơn bình thường?",
+          "hint_vi": "Gợi ý: Because our sales team visited three new clients this month."
+        },
+        {
+          "speaker": "Câu hỏi 3",
+          "text": "Have you confirmed the bank transfer with the supplier yet?",
+          "translation_vi": "Bạn đã xác nhận lệnh chuyển khoản với nhà cung cấp chưa?",
+          "hint_vi": "Gợi ý: Yes, I sent them the receipt ten minutes ago."
+        }
+      ]
+    }
+  ],
+  "topics": [
+    "Daily life",
+    "Family",
+    "Office",
+    "Work",
+    "Accounting",
+    "Finance",
+    "Business",
+    "Banking",
+    "Customer communication",
+    "Travel",
+    "Shopping",
+    "Social communication"
+  ],
+  "enVocab": [
+    {
+      "id": "en-voc-001",
+      "language": "en",
+      "term": "invoice",
+      "pronunciation": "/ˈɪnvɔɪs/",
+      "meaning_vi": "hóa đơn (yêu cầu thanh toán)",
+      "word_type": "noun",
+      "example_sentence": "Please send me the updated invoice before Friday.",
+      "example_translation_vi": "Vui lòng gửi cho tôi hóa đơn đã cập nhật trước thứ Sáu.",
+      "collocations": [
+        "issue an invoice",
+        "pay an invoice",
+        "overdue invoice"
+      ],
+      "synonyms": [
+        "bill",
+        "statement"
+      ],
+      "antonyms": [
+        "receipt"
+      ],
+      "common_mistakes": "Hay nhầm \"invoice\" (hóa đơn yêu cầu trả tiền) với \"receipt\" (biên lai sau khi đã trả tiền).",
+      "topic": "Accounting",
+      "level": "A2"
+    },
+    {
+      "id": "en-voc-002",
+      "language": "en",
+      "term": "reconcile",
+      "pronunciation": "/ˈrekənsaɪl/",
+      "meaning_vi": "đối chiếu, cân khớp sổ sách",
+      "word_type": "verb",
+      "example_sentence": "I need to reconcile our bank statements at the end of each month.",
+      "example_translation_vi": "Tôi cần đối chiếu sao kê ngân hàng vào cuối mỗi tháng.",
+      "collocations": [
+        "reconcile accounts",
+        "reconcile a bank statement",
+        "bank reconciliation"
+      ],
+      "synonyms": [
+        "match",
+        "balance"
+      ],
+      "antonyms": [
+        "discrepancy"
+      ],
+      "common_mistakes": "Tránh dịch sát từng từ từ tiếng Việt thành \"compare bank book\"; cách nói tự nhiên là \"reconcile the bank statement\".",
+      "topic": "Accounting",
+      "level": "B1"
+    },
+    {
+      "id": "en-voc-003",
+      "language": "en",
+      "term": "expense",
+      "pronunciation": "/ɪkˈspens/",
+      "meaning_vi": "chi phí, khoản chi",
+      "word_type": "noun",
+      "example_sentence": "We should submit our travel expenses by the 25th.",
+      "example_translation_vi": "Chúng ta nên nộp chứng từ chi phí công tác trước ngày 25.",
+      "collocations": [
+        "operating expenses",
+        "cut expenses",
+        "expense report"
+      ],
+      "synonyms": [
+        "cost",
+        "expenditure"
+      ],
+      "antonyms": [
+        "revenue",
+        "income"
+      ],
+      "common_mistakes": "Hay phát âm sai trọng âm đầu; trọng âm đúng rơi vào âm tiết thứ hai: /ɪk-ˈspens/.",
+      "topic": "Accounting",
+      "level": "A2"
+    },
+    {
+      "id": "en-voc-004",
+      "language": "en",
+      "term": "audit",
+      "pronunciation": "/ˈɔːdɪt/",
+      "meaning_vi": "kiểm toán",
+      "word_type": "noun / verb",
+      "example_sentence": "Our company is preparing for the annual financial audit.",
+      "example_translation_vi": "Công ty chúng tôi đang chuẩn bị cho đợt kiểm toán tài chính hàng năm.",
+      "collocations": [
+        "internal audit",
+        "external audit",
+        "conduct an audit"
+      ],
+      "synonyms": [
+        "inspection",
+        "review"
+      ],
+      "antonyms": [],
+      "common_mistakes": "Không nói \"make an audit\"; dùng \"conduct an audit\" hoặc \"carry out an audit\".",
+      "topic": "Accounting",
+      "level": "B1"
+    },
+    {
+      "id": "en-voc-005",
+      "language": "en",
+      "term": "budget",
+      "pronunciation": "/ˈbʌdʒɪt/",
+      "meaning_vi": "ngân sách",
+      "word_type": "noun / verb",
+      "example_sentence": "We stayed within our marketing budget this quarter.",
+      "example_translation_vi": "Chúng tôi đã chi tiêu trong phạm vi ngân sách marketing quý này.",
+      "collocations": [
+        "annual budget",
+        "over budget",
+        "within budget",
+        "approve a budget"
+      ],
+      "synonyms": [
+        "financial plan",
+        "allocation"
+      ],
+      "antonyms": [],
+      "common_mistakes": "Chú ý chữ \"d\" là âm câm, đọc /ˈbʌdʒɪt/ chứ không đọc /bʌt-gét/.",
+      "topic": "Finance",
+      "level": "A2"
+    },
+    {
+      "id": "en-voc-006",
+      "language": "en",
+      "term": "cash flow",
+      "pronunciation": "/ˈkæʃ fləʊ/",
+      "meaning_vi": "dòng tiền",
+      "word_type": "noun",
+      "example_sentence": "Late payments from clients can hurt our monthly cash flow.",
+      "example_translation_vi": "Việc khách hàng thanh toán chậm có thể ảnh hưởng đến dòng tiền hàng tháng của chúng tôi.",
+      "collocations": [
+        "positive cash flow",
+        "cash flow statement",
+        "manage cash flow"
+      ],
+      "synonyms": [
+        "liquidity"
+      ],
+      "antonyms": [],
+      "common_mistakes": "Nhầm giữa \"profit\" (lợi nhuận kế toán) và \"cash flow\" (tiền thực thu/thực chi).",
+      "topic": "Finance",
+      "level": "B1"
+    },
+    {
+      "id": "en-voc-007",
+      "language": "en",
+      "term": "revenue",
+      "pronunciation": "/ˈrevənjuː/",
+      "meaning_vi": "doanh thu",
+      "word_type": "noun",
+      "example_sentence": "Total revenue increased by 12 percent compared to last year.",
+      "example_translation_vi": "Tổng doanh thu tăng 12 phần trăm so với năm ngoái.",
+      "collocations": [
+        "annual revenue",
+        "generate revenue",
+        "revenue growth"
+      ],
+      "synonyms": [
+        "turnover",
+        "sales"
+      ],
+      "antonyms": [
+        "expense",
+        "loss"
+      ],
+      "common_mistakes": "Không dùng \"revenue\" ở số nhiều trừ khi nói đến nhiều nguồn thu khác nhau; thông thường dùng danh từ không đếm được.",
+      "topic": "Finance",
+      "level": "B1"
+    },
+    {
+      "id": "en-voc-008",
+      "language": "en",
+      "term": "transfer",
+      "pronunciation": "/ˈtrænsfɜːr/ (n), /trænsˈfɜːr/ (v)",
+      "meaning_vi": "chuyển khoản, chuyển tiền",
+      "word_type": "noun / verb",
+      "example_sentence": "Could you confirm once you have made the bank transfer?",
+      "example_translation_vi": "Bạn có thể xác nhận sau khi đã chuyển khoản ngân hàng không?",
+      "collocations": [
+        "bank transfer",
+        "wire transfer",
+        "transfer funds"
+      ],
+      "synonyms": [
+        "remit",
+        "wire"
+      ],
+      "antonyms": [],
+      "common_mistakes": "Không nói \"transfer money to bank\" khi ý là chuyển khoản; hãy nói \"make a bank transfer\" hoặc \"transfer money to your account\".",
+      "topic": "Banking",
+      "level": "A2"
+    },
+    {
+      "id": "en-voc-009",
+      "language": "en",
+      "term": "interest rate",
+      "pronunciation": "/ˈɪntrəst reɪt/",
+      "meaning_vi": "lãi suất",
+      "word_type": "noun",
+      "example_sentence": "The bank lowered the interest rate on business loans.",
+      "example_translation_vi": "Ngân hàng đã giảm lãi suất đối với các khoản vay doanh nghiệp.",
+      "collocations": [
+        "fixed interest rate",
+        "floating interest rate",
+        "raise interest rates"
+      ],
+      "synonyms": [
+        "borrowing rate"
+      ],
+      "antonyms": [],
+      "common_mistakes": "Tránh đọc \"interest\" thành 3 âm tiết nặng; cách đọc tự nhiên là 2 âm tiết /ˈɪntrəst/.",
+      "topic": "Banking",
+      "level": "B1"
+    },
+    {
+      "id": "en-voc-010",
+      "language": "en",
+      "term": "deadline",
+      "pronunciation": "/ˈdedlaɪn/",
+      "meaning_vi": "hạn chót",
+      "word_type": "noun",
+      "example_sentence": "We are working hard to meet the Friday deadline.",
+      "example_translation_vi": "Chúng tôi đang cố gắng hoàn thành đúng hạn chót thứ Sáu.",
+      "collocations": [
+        "meet a deadline",
+        "miss a deadline",
+        "tight deadline",
+        "extend a deadline"
+      ],
+      "synonyms": [
+        "due date",
+        "cutoff"
+      ],
+      "antonyms": [],
+      "common_mistakes": "Không nói \"catch the deadline\"; cụm từ chuẩn là \"meet the deadline\".",
+      "topic": "Office",
+      "level": "A2"
+    },
+    {
+      "id": "en-voc-011",
+      "language": "en",
+      "term": "attach",
+      "pronunciation": "/əˈtætʃ/",
+      "meaning_vi": "đính kèm (tệp trong email)",
+      "word_type": "verb",
+      "example_sentence": "Please find the monthly financial report attached.",
+      "example_translation_vi": "Vui lòng xem báo cáo tài chính hàng tháng được đính kèm.",
+      "collocations": [
+        "attach a file",
+        "attached document",
+        "please find attached"
+      ],
+      "synonyms": [
+        "enclose",
+        "include"
+      ],
+      "antonyms": [
+        "detach",
+        "remove"
+      ],
+      "common_mistakes": "Hay viết thiếu \"-ed\": \"Please find attach\" là sai; đúng là \"Please find the file attached\" hoặc \"I have attached the file\".",
+      "topic": "Office",
+      "level": "A2"
+    },
+    {
+      "id": "en-voc-012",
+      "language": "en",
+      "term": "schedule",
+      "pronunciation": "/ˈskedʒuːl/",
+      "meaning_vi": "lịch trình; sắp xếp lịch",
+      "word_type": "noun / verb",
+      "example_sentence": "Let’s schedule a quick call to discuss the quarterly numbers.",
+      "example_translation_vi": "Hãy sắp xếp một cuộc gọi nhanh để thảo luận về số liệu quý này.",
+      "collocations": [
+        "ahead of schedule",
+        "behind schedule",
+        "schedule a meeting"
+      ],
+      "synonyms": [
+        "timetable",
+        "arrange"
+      ],
+      "antonyms": [
+        "cancel"
+      ],
+      "common_mistakes": "Không nói \"make a schedule a meeting\"; dùng trực tiếp động từ \"schedule a meeting\".",
+      "topic": "Work",
+      "level": "A1"
+    },
+    {
+      "id": "en-voc-013",
+      "language": "en",
+      "term": "confirm",
+      "pronunciation": "/kənˈfɜːrm/",
+      "meaning_vi": "xác nhận",
+      "word_type": "verb",
+      "example_sentence": "Could you please confirm receipt of the documents?",
+      "example_translation_vi": "Bạn vui lòng xác nhận đã nhận được tài liệu giúp tôi nhé?",
+      "collocations": [
+        "confirm receipt",
+        "confirm an appointment",
+        "confirm details"
+      ],
+      "synonyms": [
+        "verify",
+        "acknowledge"
+      ],
+      "antonyms": [
+        "deny",
+        "cancel"
+      ],
+      "common_mistakes": "Hay nói \"confirm with me about...\" — tự nhiên hơn là \"confirm the details with me\".",
+      "topic": "Work",
+      "level": "A2"
+    },
+    {
+      "id": "en-voc-014",
+      "language": "en",
+      "term": "quotation",
+      "pronunciation": "/kwəʊˈteɪʃən/",
+      "meaning_vi": "bảng báo giá",
+      "word_type": "noun",
+      "example_sentence": "Thank you for your request. I will send you a quotation this afternoon.",
+      "example_translation_vi": "Cảm ơn yêu cầu của bạn. Tôi sẽ gửi bảng báo giá vào chiều nay.",
+      "collocations": [
+        "request a quotation",
+        "provide a quote",
+        "price quotation"
+      ],
+      "synonyms": [
+        "quote",
+        "estimate"
+      ],
+      "antonyms": [],
+      "common_mistakes": "Trong giao tiếp nhanh có thể dùng \"quote\" thay cho \"quotation\" cho tự nhiên.",
+      "topic": "Business",
+      "level": "B1"
+    },
+    {
+      "id": "en-voc-015",
+      "language": "en",
+      "term": "follow up",
+      "pronunciation": "/ˈfɒləʊ ʌp/",
+      "meaning_vi": "theo dõi tiếp, nhắc lại tiến độ",
+      "word_type": "phrasal verb",
+      "example_sentence": "I am writing to follow up on my previous email.",
+      "example_translation_vi": "Tôi viết thư này để hỏi thăm tiến độ email trước đó của tôi.",
+      "collocations": [
+        "follow up on an email",
+        "follow-up call",
+        "follow up with a client"
+      ],
+      "synonyms": [
+        "check in on"
+      ],
+      "antonyms": [
+        "ignore"
+      ],
+      "common_mistakes": "Thiếu giới từ \"on\": phải là \"follow up on the payment\", không nói \"follow up the payment\".",
+      "topic": "Customer communication",
+      "level": "B1"
+    },
+    {
+      "id": "en-voc-016",
+      "language": "en",
+      "term": "apologize",
+      "pronunciation": "/əˈpɒlədʒaɪz/",
+      "meaning_vi": "xin lỗi (lịch sự, trang trọng)",
+      "word_type": "verb",
+      "example_sentence": "I apologize for the delay in getting back to you.",
+      "example_translation_vi": "Tôi xin lỗi vì đã phản hồi bạn chậm trễ.",
+      "collocations": [
+        "apologize for the delay",
+        "apologize for the inconvenience",
+        "sincere apology"
+      ],
+      "synonyms": [
+        "say sorry"
+      ],
+      "antonyms": [],
+      "common_mistakes": "Sai giới từ: \"apologize about\" -> đúng là \"apologize FOR + danh từ / V-ing\".",
+      "topic": "Customer communication",
+      "level": "A2"
+    },
+    {
+      "id": "en-voc-017",
+      "language": "en",
+      "term": "commute",
+      "pronunciation": "/kəˈmjuːt/",
+      "meaning_vi": "đi làm hàng ngày (quãng đường đi làm)",
+      "word_type": "verb / noun",
+      "example_sentence": "My daily commute to the office takes about thirty minutes.",
+      "example_translation_vi": "Quãng đường đi làm hàng ngày của tôi mất khoảng 30 phút.",
+      "collocations": [
+        "daily commute",
+        "commute to work",
+        "long commute"
+      ],
+      "synonyms": [
+        "travel to work"
+      ],
+      "antonyms": [
+        "work remotely"
+      ],
+      "common_mistakes": "Thay vì nói dài dòng \"go from home to company every day\", dùng \"commute to work\".",
+      "topic": "Daily life",
+      "level": "A2"
+    },
+    {
+      "id": "en-voc-018",
+      "language": "en",
+      "term": "get along with",
+      "pronunciation": "/ɡet əˈlɒŋ wɪð/",
+      "meaning_vi": "hòa hợp, có mối quan hệ tốt với ai",
+      "word_type": "phrasal verb",
+      "example_sentence": "I really get along with everyone in my family and my team.",
+      "example_translation_vi": "Tôi thực sự rất hòa hợp với mọi người trong gia đình và nhóm làm việc.",
+      "collocations": [
+        "get along well with",
+        "get along with coworkers"
+      ],
+      "synonyms": [
+        "have a good relationship with"
+      ],
+      "antonyms": [
+        "argue with"
+      ],
+      "common_mistakes": "Nhầm thành \"get along together with\" — chỉ cần \"get along with someone\".",
+      "topic": "Family",
+      "level": "A2"
+    },
+    {
+      "id": "en-voc-019",
+      "language": "en",
+      "term": "boarding pass",
+      "pronunciation": "/ˈbɔːrdɪŋ pɑːs/",
+      "meaning_vi": "thẻ lên máy bay",
+      "word_type": "noun",
+      "example_sentence": "Please have your passport and boarding pass ready at the gate.",
+      "example_translation_vi": "Vui lòng chuẩn bị sẵn hộ chiếu và thẻ lên máy bay tại cửa khởi hành.",
+      "collocations": [
+        "print a boarding pass",
+        "mobile boarding pass",
+        "show your boarding pass"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "common_mistakes": "Hay nhầm \"flight ticket\" (vé đặt chỗ) với \"boarding pass\" (thẻ lên máy bay sau khi check-in).",
+      "topic": "Travel",
+      "level": "A1"
+    },
+    {
+      "id": "en-voc-020",
+      "language": "en",
+      "term": "receipt",
+      "pronunciation": "/rɪˈsiːt/",
+      "meaning_vi": "biên lai, hóa đơn đã thanh toán",
+      "word_type": "noun",
+      "example_sentence": "Could I have a receipt for this purchase, please?",
+      "example_translation_vi": "Cho tôi xin biên lai cho lần mua hàng này được không?",
+      "collocations": [
+        "keep the receipt",
+        "ask for a receipt",
+        "sales receipt"
+      ],
+      "synonyms": [
+        "proof of purchase"
+      ],
+      "antonyms": [],
+      "common_mistakes": "Chữ \"p\" là âm câm! Đọc là /rɪˈsiːt/, không đọc /rɪ-síp/.",
+      "topic": "Shopping",
+      "level": "A1"
+    },
+    {
+      "id": "en-voc-021",
+      "language": "en",
+      "term": "catch up",
+      "pronunciation": "/kætʃ ʌp/",
+      "meaning_vi": "gặp gỡ hỏi thăm nhau; bắt kịp tiến độ",
+      "word_type": "phrasal verb",
+      "example_sentence": "Let’s grab a coffee this weekend and catch up!",
+      "example_translation_vi": "Cuối tuần này đi uống cà phê và trò chuyện hỏi thăm nhau nhé!",
+      "collocations": [
+        "catch up with friends",
+        "catch up on work",
+        "catch up over coffee"
+      ],
+      "synonyms": [
+        "reconnect"
+      ],
+      "antonyms": [
+        "fall behind"
+      ],
+      "common_mistakes": "Không nói \"catch up you\"; phải là \"catch up with you\".",
+      "topic": "Social communication",
+      "level": "A2"
+    },
+    {
+      "id": "en-voc-022",
+      "language": "en",
+      "term": "clarify",
+      "pronunciation": "/ˈklærəfaɪ/",
+      "meaning_vi": "làm rõ, giải thích rõ ràng hơn",
+      "word_type": "verb",
+      "example_sentence": "Could you clarify the payment terms on page two?",
+      "example_translation_vi": "Bạn có thể làm rõ điều khoản thanh toán ở trang hai được không?",
+      "collocations": [
+        "clarify a point",
+        "clarify the requirements",
+        "ask for clarification"
+      ],
+      "synonyms": [
+        "explain clearly",
+        "make clear"
+      ],
+      "antonyms": [
+        "confuse"
+      ],
+      "common_mistakes": "Không nói \"clarify about this point\"; \"clarify\" là ngoại động từ trực tiếp: \"clarify this point\".",
+      "topic": "Business",
+      "level": "B1"
+    },
+    {
+      "id": "en-voc-023",
+      "language": "en",
+      "term": "reliable",
+      "pronunciation": "/rɪˈlaɪəbl/",
+      "meaning_vi": "đáng tin cậy",
+      "word_type": "adjective",
+      "example_sentence": "They are a very reliable supplier with on-time delivery.",
+      "example_translation_vi": "Họ là nhà cung cấp rất đáng tin cậy và luôn giao hàng đúng hẹn.",
+      "collocations": [
+        "reliable source",
+        "reliable partner",
+        "reliable data"
+      ],
+      "synonyms": [
+        "dependable",
+        "trustworthy"
+      ],
+      "antonyms": [
+        "unreliable"
+      ],
+      "common_mistakes": "Dễ viết sai thành \"relyable\" — phải đổi \"y\" thành \"i\" -> \"reliable\".",
+      "topic": "Business",
+      "level": "A2"
+    },
+    {
+      "id": "en-voc-024",
+      "language": "en",
+      "term": "routine",
+      "pronunciation": "/ruːˈtiːn/",
+      "meaning_vi": "thói quen, lịch sinh hoạt đều đặn",
+      "word_type": "noun",
+      "example_sentence": "Practicing English for 20 minutes every morning is part of my routine.",
+      "example_translation_vi": "Luyện tiếng Anh 20 phút mỗi sáng là một phần thói quen hàng ngày của tôi.",
+      "collocations": [
+        "daily routine",
+        "morning routine",
+        "stick to a routine"
+      ],
+      "synonyms": [
+        "habit",
+        "regular schedule"
+      ],
+      "antonyms": [],
+      "common_mistakes": "Đọc là /ruːˈtiːn/ (nhấn âm hai), tránh đọc thành \"rô-tin\".",
+      "topic": "Daily life",
+      "level": "A1"
+    }
+  ],
+  "correctionModes": {
+    "strict": {
+      "name": "Strict Correction",
+      "desc": "Sửa mọi lỗi ngay lập tức, kể cả lỗi nhỏ về mạo từ, giới từ hoặc thanh điệu."
+    },
+    "balanced": {
+      "name": "Balanced Correction (Mặc định)",
+      "desc": "Sửa ngay mọi lỗi ảnh hưởng nghĩa, ngữ pháp cốt lõi và cách nói thiếu tự nhiên."
+    },
+    "fluency": {
+      "name": "Fluency Mode",
+      "desc": "Ưu tiên giữ nhịp nói trôi chảy, ghi nhận lỗi quan trọng và sửa sau mỗi 2–3 lượt."
+    }
+  },
+  "aiTopics": [
+    {
+      "id": "rp-client",
+      "title": "Khách hàng hỏi tiến độ hóa đơn & chuyển khoản",
+      "domain": "Kế toán / Khách hàng"
+    },
+    {
+      "id": "rp-boss",
+      "title": "Báo cáo ngân sách & chi phí tháng với Sếp",
+      "domain": "Tài chính / Văn phòng"
+    },
+    {
+      "id": "rp-colleague",
+      "title": "Trao đổi đối chiếu sổ sách với đồng nghiệp",
+      "domain": "Văn phòng"
+    },
+    {
+      "id": "rp-bank",
+      "title": "Làm việc với nhân viên ngân hàng về lệnh chuyển tiền & lãi suất",
+      "domain": "Ngân hàng"
+    },
+    {
+      "id": "rp-hotel",
+      "title": "Nhận phòng khách sạn & yêu cầu xuất hóa đơn công tác",
+      "domain": "Du lịch / Công tác"
+    },
+    {
+      "id": "rp-shop",
+      "title": "Mua sắm & thương lượng giá với người bán hàng",
+      "domain": "Đời sống"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "pinyinSections": [
+    {
+      "id": "zh-py-initials",
+      "category": "initials",
+      "title_vi": "Thanh mẫu (声母) — Phụ âm đầu quan trọng",
+      "description_vi": "Tập trung vào các cặp âm bật hơi vs không bật hơi và nhóm âm uốn lưỡi mà người Việt hay đọc nhầm.",
+      "items": [
+        {
+          "symbol": "b / p",
+          "audio_sample": "爸爸 朋友",
+          "pinyin_sample": "bàba / péngyou",
+          "tip_vi": "b không bật hơi (như \"p\" mềm); p bật hơi mạnh ra trước miệng."
+        },
+        {
+          "symbol": "d / t",
+          "audio_sample": "大 他",
+          "pinyin_sample": "dà / tā",
+          "tip_vi": "d giống \"t\" tiếng Việt không bật hơi; t giống \"th\" bật hơi."
+        },
+        {
+          "symbol": "g / k / h",
+          "audio_sample": "工作 会计 好",
+          "pinyin_sample": "gōngzuò / kuàijì / hǎo",
+          "tip_vi": "g đọc như \"c\"; k bật hơi cuống họng; h xát nhẹ ở cổ họng (giữa h và kh)."
+        },
+        {
+          "symbol": "j / q / x",
+          "audio_sample": "经理 请 谢谢",
+          "pinyin_sample": "jīnglǐ / qǐng / xièxie",
+          "tip_vi": "Đầu lưỡi đặt sau răng dưới, mặt lưỡi nâng lên. q bật hơi mạnh; x xát nhẹ."
+        },
+        {
+          "symbol": "z / c / s",
+          "audio_sample": "早 财务 公司",
+          "pinyin_sample": "zǎo / cáiwù / gōngsī",
+          "tip_vi": "Âm đầu lưỡi thẳng (không uốn lưỡi). c bật hơi mạnh."
+        },
+        {
+          "symbol": "zh / ch / sh / r",
+          "audio_sample": "中国 查 税 确认",
+          "pinyin_sample": "Zhōngguó / chá / shuì / quèrèn",
+          "tip_vi": "Uốn đầu lưỡi lên vòm miệng trên. ch bật hơi mạnh."
+        }
+      ]
+    },
+    {
+      "id": "zh-py-finals",
+      "category": "finals",
+      "title_vi": "Vận mẫu (韵母) — Nguyên âm & vần mũi",
+      "description_vi": "Phân biệt rõ nguyên âm tròn môi ü và cặp vần mũi trước (-n) vs mũi sau (-ng).",
+      "items": [
+        {
+          "symbol": "ü (u sau j/q/x)",
+          "audio_sample": "去 需要 女",
+          "pinyin_sample": "qù / xūyào / nǚ",
+          "tip_vi": "Tròn môi như chữ \"u\" nhưng phát âm \"i\". Sau j, q, x bỏ hai dấu chấm nhưng vẫn đọc ü!"
+        },
+        {
+          "symbol": "-an / -ang",
+          "audio_sample": "单 账",
+          "pinyin_sample": "dān / zhàng",
+          "tip_vi": "-an kết thúc bằng đầu lưỡi chạm lợi; -ang mở khoang miệng rộng hơn, âm mũi sau."
+        },
+        {
+          "symbol": "-in / -ing",
+          "audio_sample": "信 银行",
+          "pinyin_sample": "xìn / yínháng",
+          "tip_vi": "-in nhẹ, gọn; -ing kéo âm mũi về phía sau cổ họng."
+        },
+        {
+          "symbol": "er (âm uốn lưỡi)",
+          "audio_sample": "二 儿子",
+          "pinyin_sample": "èr / érzi",
+          "tip_vi": "Phát âm \"ơ\" đồng thời uốn cong đầu lưỡi lên phía trên."
+        }
+      ]
+    },
+    {
+      "id": "zh-py-tones",
+      "category": "tones",
+      "title_vi": "4 Thanh điệu + Thanh nhẹ (声调)",
+      "description_vi": "Thanh điệu quyết định hoàn toàn nghĩa của từ tiếng Trung. Hãy nghe và lặp lại đủ độ cao.",
+      "items": [
+        {
+          "symbol": "Thanh 1 (ā) — Cao, ngang (55)",
+          "audio_sample": "妈 公司",
+          "pinyin_sample": "mā / gōngsī",
+          "tip_vi": "Đọc cao, đều, giữ nguyên cao độ từ đầu đến cuối, không hạ giọng."
+        },
+        {
+          "symbol": "Thanh 2 (á) — Đi lên (35)",
+          "audio_sample": "麻 银行",
+          "pinyin_sample": "má / yínháng",
+          "tip_vi": "Đi thẳng từ trung bình lên cao như giọng hỏi ngạc nhiên \"hả?\"."
+        },
+        {
+          "symbol": "Thanh 3 (ǎ) — Trầm xuống rồi lên (214)",
+          "audio_sample": "马 我好",
+          "pinyin_sample": "mǎ / wǒ hǎo",
+          "tip_vi": "Hạ thấp sâu ở cuống họng; khi đứng trước thanh 1, 2, 4 thường chỉ đọc nửa thanh 3 trầm."
+        },
+        {
+          "symbol": "Thanh 4 (à) — Dứt khoát đi xuống (51)",
+          "audio_sample": "骂 报告",
+          "pinyin_sample": "mà / bàogào",
+          "tip_vi": "Rơi nhanh, mạnh và dứt khoát từ cao xuống thấp."
+        },
+        {
+          "symbol": "Thanh nhẹ (a) — Ngắn, nhẹ",
+          "audio_sample": "谢谢 吗",
+          "pinyin_sample": "xièxie / ma",
+          "tip_vi": "Đọc rất ngắn và nhẹ, không nhấn mạnh."
+        }
+      ]
+    },
+    {
+      "id": "zh-py-sandhi",
+      "category": "sandhi",
+      "title_vi": "Quy tắc biến điệu (变调) bắt buộc nhớ",
+      "description_vi": "Nói sai biến điệu sẽ làm câu bị cứng và thiếu tự nhiên. Có 3 quy tắc cốt lõi dùng mỗi ngày.",
+      "items": [
+        {
+          "symbol": "Hai thanh 3 đi liền (3 + 3 → 2 + 3)",
+          "audio_sample": "你好 可以 很早",
+          "pinyin_sample": "ní hǎo / kéyǐ / hén zǎo",
+          "tip_vi": "Viết vẫn giữ dấu thanh 3 (nǐ hǎo), nhưng KHI ĐỌC âm đầu đổi thành thanh 2 (ní hǎo)."
+        },
+        {
+          "symbol": "Biến điệu của 不 (bù)",
+          "audio_sample": "不是 不要 不忙",
+          "pinyin_sample": "bú shì / bú yào / bù máng",
+          "tip_vi": "Trước thanh 4, 不 đổi thành thanh 2 (bú shì). Trước thanh 1, 2, 3 giữ nguyên bù."
+        },
+        {
+          "symbol": "Biến điệu của 一 (yī)",
+          "audio_sample": "一个 一起 一天",
+          "pinyin_sample": "yí gè / yìqǐ / yì tiān",
+          "tip_vi": "Trước thanh 4 đọc yí (yí gè); trước thanh 1, 2, 3 đọc yì (yì tiān); đếm số đọc yī."
+        }
+      ]
+    },
+    {
+      "id": "zh-py-confusing",
+      "category": "confusing",
+      "title_vi": "Các cặp âm dễ nhầm với người Việt",
+      "description_vi": "Bấm nghe từng cặp để luyện tai phân biệt rõ sự khác nhau.",
+      "items": [
+        {
+          "symbol": "zh vs z",
+          "audio_sample": "知道 自己",
+          "pinyin_sample": "zhīdào / zìjǐ",
+          "tip_vi": "zh uốn lưỡi (biết: zhīdào); z thẳng lưỡi (tự mình: zìjǐ)."
+        },
+        {
+          "symbol": "ch vs c",
+          "audio_sample": "吃饭 财务",
+          "pinyin_sample": "chīfàn / cáiwù",
+          "tip_vi": "Cả hai đều bật hơi, nhưng ch uốn lưỡi còn c để thẳng lưỡi."
+        },
+        {
+          "symbol": "sh vs s",
+          "audio_sample": "十 四",
+          "pinyin_sample": "shí / sì",
+          "tip_vi": "Cặp kinh điển \"10 (shí)\" và \"4 (sì)\" — cực kỳ quan trọng khi đọc số tiền và hóa đơn!"
+        },
+        {
+          "symbol": "q vs ch",
+          "audio_sample": "请 查",
+          "pinyin_sample": "qǐng / chá",
+          "tip_vi": "q đặt lưỡi thấp sát răng dưới; ch uốn đầu lưỡi lên trên."
+        }
+      ]
+    }
+  ],
+  "hskRoadmap": [
+    {
+      "level": "HSK1",
+      "focus": true,
+      "desc": "Phát âm Pinyin, 4 thanh điệu, biến điệu, chào hỏi, công ty, mua sắm cơ bản (~150–500 từ HSK 3.0)."
+    },
+    {
+      "level": "HSK2",
+      "focus": true,
+      "desc": "Giao tiếp văn phòng, hẹn lịch họp, ngân hàng, phủ định 不/没, đọc hiểu đoạn ngắn."
+    },
+    {
+      "level": "HSK3",
+      "focus": true,
+      "desc": "Hóa đơn (发票), chuyển khoản (转账), ngân sách (预算), câu chữ 把, email & tin nhắn công việc."
+    },
+    {
+      "level": "HSK4",
+      "focus": false,
+      "desc": "Thảo luận kinh doanh độc lập, giải thích số liệu, xử lý phàn nàn khách hàng."
+    },
+    {
+      "level": "HSK5",
+      "focus": false,
+      "desc": "Đọc báo cáo tài chính tiếng Trung, đàm phán hợp đồng thương mại."
+    },
+    {
+      "level": "HSK6",
+      "focus": false,
+      "desc": "Giao tiếp và thuyết trình lưu loát chuẩn HSK 3.0 nâng cao."
+    }
+  ]
+}

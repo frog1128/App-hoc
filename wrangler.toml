@@ -1,0 +1,15 @@
+name = "my-language-tutor"
+main = "worker/index.ts"
+compatibility_date = "2025-02-14"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+# Để bật đồng bộ tiến độ PC <-> iPhone và đối chiếu Team qua Cloudflare KV (0 đồng):
+# 1. Chạy: npx wrangler kv namespace create TUTOR_SYNC
+# 2. Bỏ comment 3 dòng dưới và dán id vừa tạo vào:
+# [[kv_namespaces]]
+# binding = "TUTOR_SYNC"
+# id = "PASTE_YOUR_KV_NAMESPACE_ID_HERE"

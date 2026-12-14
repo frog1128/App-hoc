@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0D7A6F"/>
+  <rect x="36" y="36" width="440" height="440" rx="88" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="8"/>
+  <g fill="#FFFFFF">
+    <path d="M126 168c0-20 16-36 36-36h188c20 0 36 16 36 36v120c0 20-16 36-36 36H228l-62 52c-8 6-20 1-20-9v-43h-20c-20 0-36-16-36-36V168z" fill-opacity="0.14"/>
+    <text x="192" y="258" font-family="system-ui, -apple-system, sans-serif" font-size="112" font-weight="800" text-anchor="middle" letter-spacing="-4">En</text>
+    <text x="330" y="256" font-family="system-ui, -apple-system, sans-serif" font-size="96" font-weight="700" text-anchor="middle" fill="#FDE68A">中</text>
+    <rect x="148" y="294" width="216" height="10" rx="5" fill="#FDE68A" fill-opacity="0.9"/>
+    <text x="256" y="388" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="600" text-anchor="middle" fill="#E6F4F1" letter-spacing="2">TUTOR</text>
+  </g>
+</svg>
