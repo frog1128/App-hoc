@@ -28,6 +28,7 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,ico,png,svg,webmanifest}'],
+        maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         navigateFallbackDenylist: [/^\/api\//],
       },
     }),
@@ -35,5 +36,14 @@ export default defineConfig({
   build: {
     outDir: 'dist',
     emptyOutDir: true,
+    chunkSizeWarningLimit: 900,
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          const match = id.match(/src\/data\/en-vocab\/(a1|a2|b1|b2|c1|c2)\.json$/);
+          if (match) return `en-vocab-${match[1]}`;
+        },
+      },
+    },
   },
 });

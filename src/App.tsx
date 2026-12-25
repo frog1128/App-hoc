@@ -39,6 +39,7 @@ import {
   computeLanguageProgress,
   ensureSeeded,
   getActiveDB,
+  getMergedVocabulary,
   getOrCreateDailyPlan,
   logStudySession,
   toDateKey,
@@ -116,6 +117,7 @@ export function App() {
   const [ready, setReady] = useState(false);
   const [route, setRoute] = useState<RouteId>(() => parseHashRoute());
   const [activeLanguage, setActiveLanguage] = useState<LanguageCode>('en');
+  const [vocabInitialLevel, setVocabInitialLevel] = useState<string>('all');
   const [activeUser, setActiveUser] = useState<UserAccount>(() => getActiveUser());
   const [menuOpen, setMenuOpen] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
@@ -169,7 +171,7 @@ export function App() {
       db.app_settings.get('singleton'),
       getOrCreateDailyPlan(toDateKey(), db),
       db.learning_levels.toArray(),
-      db.vocabulary.toArray(),
+      getMergedVocabulary(db),
       db.vocabulary_review.toArray(),
       db.grammar_lessons.toArray(),
       db.learning_sessions.toArray(),
@@ -235,6 +237,15 @@ export function App() {
     }
     window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
   }, []);
+
+  const navigateToVocabLevel = useCallback(
+    (level: string, lang: LanguageCode = 'en') => {
+      setActiveLanguage(lang);
+      setVocabInitialLevel(level);
+      navigate('vocabulary');
+    },
+    [navigate]
+  );
 
   const handleChangeLanguage = useCallback(
     (lang: LanguageCode) => {
@@ -488,6 +499,7 @@ export function App() {
                 progressEn={progressEn}
                 progressZh={progressZh}
                 levels={levels}
+                vocabTotal={vocabList.filter((v) => v.language === activeLanguage).length}
                 reviews={reviews}
                 errors={errors}
                 grammarLessons={grammarLessons}
@@ -499,9 +511,10 @@ export function App() {
             {route === 'english' && (
               <EnglishPage
                 levels={levels}
-                vocabCount={vocabList.filter((v) => v.language === 'en').length}
+                enVocab={vocabList.filter((v) => v.language === 'en')}
                 grammarCount={grammarLessons.filter((g) => g.language === 'en').length}
                 onNavigate={navigate}
+                onStudyVocabLevel={(lvl) => navigateToVocabLevel(lvl, 'en')}
                 onRefresh={refreshData}
                 onToast={showToast}
               />
@@ -520,6 +533,7 @@ export function App() {
             {route === 'vocabulary' && (
               <VocabularyPage
                 activeLanguage={activeLanguage}
+                initialLevel={vocabInitialLevel}
                 vocabList={vocabList}
                 reviews={reviews}
                 voiceSettings={settings.voice}

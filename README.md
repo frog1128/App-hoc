@@ -38,3 +38,13 @@ npx wrangler deploy
 npx wrangler secret put OPENAI_API_KEY
 ```
 Sau đó bật trong mục **Cài đặt** của ứng dụng.
+
+## Kho từ vựng Tiếng Anh CEFR A1–C2 & Nguồn dữ liệu mở
+Bộ từ vựng Tiếng Anh tích hợp sẵn **9.220 từ** đầy đủ theo 6 cấp độ CEFR (bao phủ 100% Oxford 3000 & Oxford 5000 cùng từ vựng C2 nâng cao), kèm phiên âm IPA, loại từ, nghĩa tiếng Việt, câu ví dụ và phân loại chủ đề:
+- **A1**: 910 từ • **A2**: 1.116 từ • **B1**: 1.349 từ • **B2**: 2.354 từ • **C1**: 2.252 từ • **C2**: 1.239 từ
+
+Ghi nhận nguồn dữ liệu mở (Attribution):
+- [TDict](https://github.com/pyhyper/TDict) by `pyhyper` (MIT License with Attribution)
+- [English–Vietnamese Dictionary](https://github.com/skypediacode/english-vietnamese-dictionary) (CC BY-SA 4.0)
+- [Open Language Profiles — CEFR-J & Octanove C1/C2](https://github.com/openlanguageprofiles/olp-en-cefrj) (TUFS CEFR-J / Octanove Labs, CC BY-SA 4.0)
+

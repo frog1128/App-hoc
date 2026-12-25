@@ -90,6 +90,7 @@ export interface VocabItem {
   example_translation_vi: string;
   collocations?: string[];
   synonyms?: string[];
+  antonyms?: string[];
   common_mistake_vi?: string;
   level: string;
   topic: string;

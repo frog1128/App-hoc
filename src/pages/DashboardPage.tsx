@@ -31,6 +31,7 @@ interface DashboardPageProps {
   progressEn: LanguageProgressSummary;
   progressZh: LanguageProgressSummary;
   levels: LearningLevel[];
+  vocabTotal: number;
   reviews: VocabReview[];
   errors: ErrorLogEntry[];
   grammarLessons: GrammarLesson[];
@@ -47,6 +48,7 @@ export function DashboardPage({
   progressEn,
   progressZh,
   levels,
+  vocabTotal,
   reviews,
   errors,
   grammarLessons,
@@ -60,10 +62,9 @@ export function DashboardPage({
   const todayMinutes = progressEn.today_minutes + progressZh.today_minutes;
   const pct = Math.min(100, Math.round((todayMinutes / Math.max(1, targetMinutes)) * 100));
 
-  // Fixed: Filter both due count AND total count strictly to activeLanguage
   const langReviews = reviews.filter((r) => r.language === activeLanguage);
-  const dueCount = langReviews.filter((r) => isDue(r.next_review_at)).length;
-  const totalLangVocab = langReviews.length;
+  const dueCount = langReviews.filter((r) => r.status !== 'new' && isDue(r.next_review_at)).length;
+  const totalLangVocab = vocabTotal;
 
   const langErrors = errors.filter((e) => e.language === activeLanguage && !e.resolved);
   const langLevel =
@@ -130,9 +131,13 @@ export function DashboardPage({
             <div className="stat-label">Trình độ {isEn ? 'Anh' : 'Trung'}</div>
           </div>
           <div className="stat-tile">
-            <div className="stat-value">{dueCount}</div>
+            <div className="stat-value">
+              {dueCount > 0 ? dueCount : totalLangVocab.toLocaleString('vi-VN')}
+            </div>
             <div className="stat-label">
-              Từ {isEn ? 'Anh' : 'Trung'} cần ôn (tổng {totalLangVocab})
+              {dueCount > 0
+                ? `Từ ${isEn ? 'Anh' : 'Trung'} cần ôn (tổng ${totalLangVocab.toLocaleString('vi-VN')})`
+                : `Tổng từ ${isEn ? 'Anh (A1–C2)' : 'Trung'} SRS`}
             </div>
           </div>
           <div className="stat-tile">
@@ -158,7 +163,11 @@ export function DashboardPage({
             onClick={() => onNavigate('vocabulary')}
           >
             <BookOpen size={15} />
-            <span>Ôn {dueCount} từ SRS</span>
+            <span>
+              {dueCount > 0
+                ? `Ôn ${dueCount} từ SRS`
+                : `Học ${totalLangVocab.toLocaleString('vi-VN')} từ SRS`}
+            </span>
           </button>
           <button
             type="button"

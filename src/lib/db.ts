@@ -1,5 +1,6 @@
 import Dexie, { type Table } from 'dexie';
 import curriculum from '../data/curriculum.json';
+import { getBuiltInVocab, isBuiltInVocabId } from '../data/enVocabBank';
 import type {
   AppSettings,
   DailyLearningPlan,
@@ -203,30 +204,6 @@ export async function ensureSeeded(db: TutorDB = getActiveDB(), account?: UserAc
     ]);
   }
 
-  const vocabCount = await db.vocabulary.count();
-  if (vocabCount === 0) {
-    const allVocab = [...(curriculum.enVocab as VocabItem[]), ...(curriculum.zhVocab as VocabItem[])].map((v) => ({
-      ...v,
-      dedupe_key: makeDedupeKey(v.language, v.term),
-      is_hard: false,
-      is_custom: false,
-      created_at: ts,
-    }));
-    await db.vocabulary.bulkPut(allVocab);
-    await db.vocabulary_review.bulkPut(
-      allVocab.map((v) => ({
-        id: `rev-${v.id}`,
-        vocabulary_id: v.id,
-        language: v.language,
-        status: 'new' as const,
-        repetitions: 0,
-        interval_days: 0,
-        ease_factor: 2.5,
-        next_review_at: ts,
-      }))
-    );
-  }
-
   const gramCount = await db.grammar_lessons.count();
   if (gramCount === 0) {
     const allGrammar = [
@@ -239,6 +216,45 @@ export async function ensureSeeded(db: TutorDB = getActiveDB(), account?: UserAc
     }));
     await db.grammar_lessons.bulkPut(allGrammar);
   }
+}
+
+/**
+ * Returns the full built-in curriculum vocabulary (CEFR A1-C2 English + HSK Chinese)
+ * merged with user custom words and user flags (e.g. is_hard) stored in IndexedDB.
+ */
+export async function getMergedVocabulary(db: TutorDB = getActiveDB()): Promise<VocabItem[]> {
+  const stored = await db.vocabulary.toArray();
+  const builtIn = getBuiltInVocab();
+
+  if (stored.length === 0) {
+    return builtIn;
+  }
+
+  const byId = new Map<string, VocabItem>();
+  const byDedupe = new Map<string, VocabItem>();
+  for (const row of stored) {
+    byId.set(row.id, row);
+    const key = row.dedupe_key || makeDedupeKey(row.language, row.term);
+    byDedupe.set(key, row);
+  }
+
+  const matchedStoredIds = new Set<string>();
+  const mergedBuiltIn = builtIn.map((item) => {
+    const key = item.dedupe_key || makeDedupeKey(item.language, item.term);
+    const override = byId.get(item.id) ?? byDedupe.get(key);
+    if (!override) return item;
+    matchedStoredIds.add(override.id);
+    if (override.is_hard) {
+      return { ...item, is_hard: true };
+    }
+    return item;
+  });
+
+  const customItems = stored.filter(
+    (row) => !matchedStoredIds.has(row.id) && !isBuiltInVocabId(row.id)
+  );
+
+  return customItems.length > 0 ? [...customItems, ...mergedBuiltIn] : mergedBuiltIn;
 }
 
 export async function getOrCreateDailyPlan(dateKey = toDateKey(), db: TutorDB = getActiveDB()): Promise<DailyLearningPlan> {
@@ -476,7 +492,19 @@ export interface BackupPayload {
 export async function exportBackup(db: TutorDB = getActiveDB()): Promise<BackupPayload> {
   const tables: Record<string, unknown[]> = {};
   for (const name of BACKUP_TABLES) {
-    tables[name] = await db.table(name).toArray();
+    if (name === 'vocabulary') {
+      const rows = (await db.vocabulary.toArray()).filter(
+        (v) => v.is_custom || v.is_hard || !isBuiltInVocabId(v.id)
+      );
+      tables[name] = rows;
+    } else if (name === 'vocabulary_review') {
+      const rows = (await db.vocabulary_review.toArray()).filter(
+        (r) => r.status !== 'new' || r.repetitions > 0 || Boolean(r.last_reviewed_at)
+      );
+      tables[name] = rows;
+    } else {
+      tables[name] = await db.table(name).toArray();
+    }
   }
   return {
     schema_version: 2,
@@ -519,11 +547,11 @@ export async function buildTeamSnapshotForUser(
 ): Promise<TeamMemberSnapshot> {
   const db = getDBForUser(account.id);
   await ensureSeeded(db, account);
-  const [enProg, zhProg, levels, vocabTotal] = await Promise.all([
+  const [enProg, zhProg, levels, mergedVocab] = await Promise.all([
     computeLanguageProgress('en', db),
     computeLanguageProgress('zh', db),
     db.learning_levels.toArray(),
-    db.vocabulary.count(),
+    getMergedVocabulary(db),
   ]);
 
   const enLevel = levels.find((l) => l.language === 'en' && l.skill === 'speaking')?.level ?? 'A1';
@@ -542,7 +570,7 @@ export async function buildTeamSnapshotForUser(
     en_level: enLevel,
     zh_level: zhLevel,
     vocab_mastered: enProg.vocab_mastered + zhProg.vocab_mastered,
-    vocab_total: vocabTotal,
+    vocab_total: mergedVocab.length,
     errors_resolved: enProg.errors_resolved + zhProg.errors_resolved,
     errors_open: enProg.errors_open + zhProg.errors_open,
     sessions_count: enProg.sessions_count + zhProg.sessions_count,
